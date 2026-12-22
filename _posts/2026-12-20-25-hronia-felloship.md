@@ -1,10 +1,10 @@
 ---
 layout: post
-real-post-title: 25 χρόνια Συντροφιά του Δαχτυλιδιού
+title: 25 χρόνια Συντροφιά του Δαχτυλιδιού
 featured-image: /films/for1.jpg
 featured-image-alt: Συντροφιά του Δαχτυλιδιού
 image:
-  path: /assets/images//films/for1.jpg
+  path: /assets/images/films/for1.jpg
   height: 100
   width: 100
 categories: [movies]
