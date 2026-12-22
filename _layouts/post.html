@@ -63,18 +63,13 @@ layout: default
         <a class="flex justify-start xl:justify-end items-center text-black hover:text-blue-700" href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank"><i class="ri-facebook-circle-fill text-4xl xl:text-2xl"></i><span class="text-4xl xl:text-xl"> Share on Facebook</span></a>
       </div>
     </div>
+
+    <!-- Comments: Comentario, hosted on the Raspberry Pi -->
+    <div class="border-t-2 xl:border-t border-black border-solid pt-6 w-full">
+      <script defer src="https://comments.lakserk.com/comentario.js"></script>
+      <comentario-comments theme="light"></comentario-comments>
+    </div>
    
   </div>
   
 </div>
-
-
-
-
-<script src="https://utteranc.es/client.js"
-        repo="industriesofinferno/industriesofinferno.github.io"
-        issue-term="pathname"
-        theme="github-dark"
-        crossorigin="anonymous"
-        async>
-</script>
