@@ -42,3 +42,6 @@ relative_permalinks: false
 
 postcss:
   cache: false
+
+feed:
+  excerpt_only: true
