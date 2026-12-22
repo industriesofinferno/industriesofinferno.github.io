@@ -5,8 +5,6 @@ featured-image: /music/darksonority.jpg
 featured-image-alt: kaosrekviem cover
 image:
   path: /assets/images/music/darksonority.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, norway, 2012]
 excerpt: Ένα EP διαμάντι, το οποίο πέρασε σχετικά απαρατήρητο, αλλά έμπασε τη μπάντα πολύ ψηλά στη λίστα των must-follow.

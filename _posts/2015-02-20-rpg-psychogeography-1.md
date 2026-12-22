@@ -5,8 +5,6 @@ featured-image: elmore.jpg
 featured-image-alt: fellowship of the lance
 image:
   path: /assets/images/elmore.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg]
 excerpt: Μια απόπειρα για σκιαγραφή της δικής μου ψυχογεωγραφίας των επιτραπέζιων RPG.

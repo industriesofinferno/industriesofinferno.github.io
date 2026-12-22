@@ -5,8 +5,6 @@ featured-image: /music/ebonillumin.jpg
 featured-image-alt: zalmoxis
 image:
   path: /assets/images/music/ebonillumin.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, uk, 2015]
 excerpt: A rough diamond of an album which has more in kin with the avant-garde than experimental music, managing to convey its concept effortlessly.

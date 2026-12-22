@@ -5,8 +5,6 @@ featured-image: /music/sargeist-feeding-the-crawling-shadows.jpg
 featured-image-alt: Behold the Son of Plagues cover
 image:
   path: /assets/images/music/sargeist-feeding-the-crawling-shadows.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, finland, 2014]
 excerpt: Morosely pleasant upon listening, it may be a tad lengthier than needed, but still the fact remains that “Feeding the Crawling Shadows” is evidence of Sargeist still being alive and kicking.

@@ -5,8 +5,6 @@ featured-image: skala1.jpg
 featured-image-alt: skala1
 image:
   path: /assets/images/skala1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, theory, 2015]
 excerpt: An article concerning the way progress is implemented in RPGs - part 1.

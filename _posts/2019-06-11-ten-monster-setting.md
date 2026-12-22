@@ -5,8 +5,6 @@ featured-image: /trpg/giants-coffin-1.jpg
 featured-image-alt: giants-coffin-1
 image:
   path: /assets/images/trpg/giants-coffin-1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff]
 excerpt: An underworld setting in response to the tenmonstersetting challenge.

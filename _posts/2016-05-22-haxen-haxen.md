@@ -5,8 +5,6 @@ featured-image: /music/haxen-haxen.jpg
 featured-image-alt: haxen-haxen
 image:
   path: /assets/images/music/haxen-haxen.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2016]
 excerpt: Ambience floating upon the wanderer’s path, a path ravaged by snow and trees.

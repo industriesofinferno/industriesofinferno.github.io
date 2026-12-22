@@ -5,8 +5,6 @@ featured-image: /folklore/witchbridge.jpg
 featured-image-alt: witchbridge
 image:
   path: /assets/images/folklore/witchbridge.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff, bestiary]
 excerpt: Inspired by the build a witch challenge.

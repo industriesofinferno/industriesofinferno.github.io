@@ -5,8 +5,6 @@ featured-image: baldr.jpg
 featured-image-alt: Death of Balder
 image:
   path: /assets/images/baldr.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [norse mythology, 2009]
 excerpt: An unpublished short story of mine, written circa 2009, being a take on the well-known Norse myth. I translated it in English some 2 years ago. 

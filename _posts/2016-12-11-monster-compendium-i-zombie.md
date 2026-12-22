@@ -5,8 +5,6 @@ featured-image: /folklore/Wiedergaenger.jpg
 featured-image-alt: Wiedergaenger
 image:
   path: /assets/images/folklore/Wiedergaenger.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [folklore, horror, bestiary]
 excerpt: Concerning zombies.

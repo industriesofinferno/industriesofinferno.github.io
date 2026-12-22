@@ -5,8 +5,6 @@ featured-image: /music/smorzando.jpg
 featured-image-alt: Smrad cover
 image:
   path: /assets/images/music/smorzando.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, switzerland, 2008]
 excerpt: Ένα δημιούργημα που δεν φοβάται να ντεμπουτάρει κάθε κομμάτι με συναισθηματικά τονισμένα ριφ (τα οποία πολλοί θα τα κράταγαν για την κορύφωση), ενώ οι αβυσσαλέες ανάσες κυριαρχούν.

@@ -5,8 +5,6 @@ featured-image: /books/kapoioiden.jpg
 featured-image-alt: Κάποιοι δεν πεθαίνουν ποτέ
 image:
   path: /assets/images/books/kapoioiden.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, 2024]
 excerpt: Ατμοσφαιρικός τρόμος και κοινωνική κριτική στη μετακομμουνιστική Ρουμανία

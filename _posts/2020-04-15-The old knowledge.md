@@ -5,8 +5,6 @@ featured-image: /books/theoldknowledge1.jpg
 featured-image-alt: testofme
 image:
   path: /assets/images/books/theoldknowledge1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, rosalie parker, 2011]
 excerpt: The Old Knowledge and Other Strange Tales is proven a spectacular debut, modern subtle weirdness done right.

@@ -5,8 +5,6 @@ featured-image: pc110013.jpg
 featured-image-alt: pc110013
 image:
   path: /assets/images/pc110013.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, translations]
 excerpt: Μετάφραση του Primal City του Clark Ashton Smith.

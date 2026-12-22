@@ -5,8 +5,6 @@ featured-image: /music/haethen.jpg
 featured-image-alt: Hæthen
 image:
   path: /assets/images/music/haethen.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2015]
 excerpt: Embracing melody in a satisfying way, the album seems like a force of nature, imperious in its path through a northern forest.

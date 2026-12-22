@@ -5,8 +5,6 @@ featured-image: /music/kaffaljidhma.jpg
 featured-image-alt: kaffaljidhma
 image:
   path: /assets/images/music/kaffaljidhma.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, netherlands, 2016]
 excerpt: Ambience floating upon the wanderer’s path, a path ravaged by snow and trees.

@@ -5,8 +5,6 @@ featured-image: deathripping4.png
 featured-image-alt: deathripping4
 image:
   path: /assets/images/deathripping4.png
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [2015]
 excerpt: Ένα διήγημα του 2015.

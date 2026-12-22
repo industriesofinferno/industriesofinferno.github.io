@@ -5,8 +5,6 @@ featured-image: /music/bookofsand.jpg
 featured-image-alt: bookofsand
 image:
   path: /assets/images/music/bookofsand.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2016]
 excerpt: Black metal done right; dark, slithering, raw, menacing, otherworldly.

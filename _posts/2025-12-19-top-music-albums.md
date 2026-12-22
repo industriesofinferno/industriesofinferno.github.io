@@ -5,8 +5,6 @@ featured-image: /music/charthor.png
 featured-image-alt: charthor
 image:
   path: /assets/music/charthor.png
-  height: 100
-  width: 100
 categories: [music]
 tags:  [lists, 2025]
 excerpt: Τα κορυφαία φετινά άλμπουμ

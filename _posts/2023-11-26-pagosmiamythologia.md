@@ -5,8 +5,6 @@ featured-image: /books/pagkosmios-mithologia-ditomo.jpg
 featured-image-alt: pagkosmios-mithologia-ditomo.jpg
 image:
   path: /assets/images/books/pagkosmios-mithologia-ditomo.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [animportantbook, mythology]
 excerpt: Ένα δίτομο μυθολογικό κομψοτέχνημα 

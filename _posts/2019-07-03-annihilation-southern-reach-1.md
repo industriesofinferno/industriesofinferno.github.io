@@ -5,8 +5,6 @@ featured-image: /books/jeff-vandermeer-annihilation-highlark.jpg
 featured-image-alt: jeff-vandermeer-annihilation-highlark
 image:
   path: /assets/images/books/jeff-vandermeer-annihilation-highlark.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, 2014]
 excerpt: An excellent genre crossover, it emits an air of vagueness which satisfyingly rewards active imagining initiatives.

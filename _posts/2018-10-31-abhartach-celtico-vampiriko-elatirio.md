@@ -5,8 +5,6 @@ featured-image: /folklore/zz19_017.jpg
 featured-image-alt: zz19_017
 image:
   path: /assets/images/folklore/zz19_017.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [folklore, horror, bestiary]
 excerpt: Concerning vampires.

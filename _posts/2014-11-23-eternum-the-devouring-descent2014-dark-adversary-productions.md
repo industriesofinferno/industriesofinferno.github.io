@@ -5,8 +5,6 @@ featured-image: /music/The_Devouring_Descent.jpg
 featured-image-alt: The_Devouring_Descent
 image:
   path: /assets/images/music/The_Devouring_Descent.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, germany, 2014]
 excerpt: Επικό και μεγαλόπρεπο σαν τον πολικό ορίζοντα, το άλμπουμ βρυχάται σαν τον ουράνιο λύκο του καταπληκτικού εξωφύλλου.

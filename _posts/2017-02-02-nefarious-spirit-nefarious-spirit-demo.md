@@ -5,8 +5,6 @@ featured-image: /music/nefspirit.jpg
 featured-image-alt: nefspirit
 image:
   path: /assets/images/music/nefspirit.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2016]
 excerpt: High-caliber black metal, a demo that speaks tones of the band’s devotion to the black metal past.

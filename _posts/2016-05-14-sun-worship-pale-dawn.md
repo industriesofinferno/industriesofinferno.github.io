@@ -5,8 +5,6 @@ featured-image: /music/sunworshippaledawn.jpg
 featured-image-alt: sunworshippaledawn
 image:
   path: /assets/images/music/sunworshippaledawn.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, germany, 2016]
 excerpt: Giant plateaus of pure majestic inhumanity, now and forever reclaimed by the elements; the moment of arctic dawn after months of darkness, forever frozen in time.

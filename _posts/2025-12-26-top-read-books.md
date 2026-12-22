@@ -5,8 +5,6 @@ featured-image: /dolmenbooks.jpg
 featured-image-alt: dolmenbooks
 image:
   path: /assets/images/dolmenbooks.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [lists, 2025]
 excerpt: Βιβλία που διάβασα και ξεχώρισα το 2025

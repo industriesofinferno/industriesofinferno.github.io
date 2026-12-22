@@ -5,8 +5,6 @@ featured-image: /music/thorns1.jpg
 featured-image-alt: Trøndertun cover
 image:
   path: /assets/images/music/thorns1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, norway, 1992]
 excerpt:  Μια δημιουργία που μας αφήνει με την απορία του πως θα ηχούσε ένα ολοκληρωμένο τους άλμπουμ κάπου εκεί το 1993-4.  

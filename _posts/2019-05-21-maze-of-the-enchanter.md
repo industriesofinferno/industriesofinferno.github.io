@@ -5,8 +5,6 @@ featured-image: /books/mazeofenchanter.jpg
 featured-image-alt: mazeofenchanter
 image:
   path: /assets/images/books/mazeofenchanter.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, fantasy, sci-fi]
 excerpt: Διαβάζοντας τον τέταρτο τόμο με τα άπαντα πεζά του Clark Ashton Smith

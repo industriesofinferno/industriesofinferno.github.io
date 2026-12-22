@@ -5,8 +5,6 @@ featured-image: /trpg/banks-nw.jpg
 featured-image-alt: banks-nw
 image:
   path: /assets/images/trpg/banks-nw.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff]
 excerpt: A riverside village for a secluded setting.

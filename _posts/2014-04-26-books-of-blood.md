@@ -5,8 +5,6 @@ featured-image: /books/booksofblood1.jpg
 featured-image-alt: booksofbloodcover
 image:
   path: /assets/images/books/booksofblood1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, 1984]
 excerpt: Μια ματιά στο πρώτο από τα Βιβλία του Αίματος.

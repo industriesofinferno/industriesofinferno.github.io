@@ -5,8 +5,6 @@ featured-image: /books/heraldhidden.jpg
 featured-image-alt: heraldhidden
 image:
   path: /assets/images/books/heraldhidden.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, mark valentine, 2013]
 excerpt: Despite embracing the trappings of the detective and ghost-story genres, Herald of the Hidden breaks away with them at crucial points in an innovative way, all the time retaining the essence of a cozy candle-flame read.

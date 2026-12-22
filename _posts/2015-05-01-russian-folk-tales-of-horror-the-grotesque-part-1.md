@@ -5,8 +5,6 @@ featured-image: /folklore/slavic_mythology__rusalka_by_masiani-d6bxjkg.jpg
 featured-image-alt: slavic_mythology__rusalka_by_masiani
 image:
   path: /assets/images/folklore/slavic_mythology__rusalka_by_masiani-d6bxjkg.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [russia, mythology, folklore, horror]
 excerpt: First part of a feature about russian horror folktales.

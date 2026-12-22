@@ -5,8 +5,6 @@ featured-image: /videogames/morningstar/1.jpg
 featured-image-alt: morningstar cover
 image:
   path: /assets/images/videogames/morningstar/1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [adventure games, 2015]
 excerpt: It manages to build a bit on isolation and “stranded” themes, is slightly menacing, but ends up gainsaying the expectations that it creates, mainly due to its limited, demo-like nature.

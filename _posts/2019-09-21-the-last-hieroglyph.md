@@ -5,8 +5,6 @@ featured-image: /books/lasth.jpg
 featured-image-alt: lasth
 image:
   path: /assets/images/books/lasth.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, fantasy, sci-fi]
 excerpt: Διαβάζοντας τον πέμπτο τόμο με τα άπαντα πεζά του Clark Ashton Smith

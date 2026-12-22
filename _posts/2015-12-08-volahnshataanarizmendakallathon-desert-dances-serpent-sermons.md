@@ -5,8 +5,6 @@ featured-image: /music/desertdances1.jpg
 featured-image-alt: desertdances1
 image:
   path: /assets/images/music/desertdances1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2015]
 excerpt:

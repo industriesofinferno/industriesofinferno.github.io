@@ -5,8 +5,6 @@ featured-image: /music/drowning1.jpg
 featured-image-alt: drowning1
 image:
   path: /assets/images/music/drowning1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, australia, 2015]
 excerpt: Recommended for all who crave for dark, atmospheric black metal, the kind of which resounds deeply with the spirit of the necrotic.

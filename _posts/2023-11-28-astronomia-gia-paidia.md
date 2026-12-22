@@ -5,8 +5,6 @@ featured-image: /books/astro1.jpg
 featured-image-alt: astro1
 image:
   path: /assets/images/books/astro1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [animportantbook, astronomy, 1986]
 excerpt: Με τα μάτια καρφωμένα στ' άστρα

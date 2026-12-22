@@ -5,8 +5,6 @@ featured-image: owls.jpg
 featured-image-alt: owls
 image:
   path: /assets/images/owls
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [occult, tv]
 excerpt: Twin peaks and occult philosophy

@@ -5,8 +5,6 @@ featured-image: /books/nightmaster1.jpg
 featured-image-alt: nightmaster1
 image:
   path: /assets/images/books/nightmaster1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, fantasy, 1978]
 excerpt: A masterpiece of lyrical fantasy

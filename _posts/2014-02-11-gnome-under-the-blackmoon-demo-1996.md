@@ -5,8 +5,6 @@ featured-image: /music/gnome1.jpg
 featured-image-alt: Under the Blackmoon cover
 image:
   path: /assets/images/music/gnome1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, japan, 1996]
 excerpt: Μια κυκλοφορία που στέκεται θαρραλέα στο γενικό χρονικό πλαίσιο που ηχογραφήθηκε και δείχνει ότι κάτι αναμόχλευε κάποτε στην Ιαπωνία

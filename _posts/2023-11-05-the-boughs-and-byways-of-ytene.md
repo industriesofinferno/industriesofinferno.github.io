@@ -5,8 +5,6 @@ featured-image: /books/ytene2.jpg
 featured-image-alt: ytene
 image:
   path: /assets/images/books/ytene2.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, folklore, 2023]
 excerpt: Ένα μυθιστόρημα για το πνεύμα της υπαίθρου και των μονοπατιών

@@ -5,8 +5,6 @@ featured-image: /music/akhlys-the-dreaming.jpg
 featured-image-alt: akhlys
 image:
   path: /assets/images/music/akhlys-the-dreaming.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, germany, 2020]
 excerpt: Its most abstract, ambient-like structure, not as dense and complex as in the mother-ship’s creations, manages to conjure almost effortlessly a spectral soundscape of the night void, one from which it is not easy for the listener to escape unwounded.

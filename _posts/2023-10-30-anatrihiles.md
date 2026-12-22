@@ -5,8 +5,6 @@ featured-image: /books/anatrichiles_seira.jpg
 featured-image-alt: anatrichiles_seira
 image:
   path: /assets/images/books/anatrichiles_seira.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, horror, lists]
 excerpt: Τα βιβλία του (πράσινου) αίματος

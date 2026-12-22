@@ -5,8 +5,6 @@ featured-image: /music/griftes2.jpg
 featured-image-alt: Grifteskymfning
 image:
   path: /assets/images/music/griftes2.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, sweden]
 excerpt: Οι Grifteskymfning έχουν ήδη αφήσει το στίγμα τους στην Σκανδιναβία των late 00’s/early10’s.

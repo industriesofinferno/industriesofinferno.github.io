@@ -5,8 +5,6 @@ featured-image: /folklore/baba.jpg
 featured-image-alt: baba
 image:
   path: /assets/images/folklore/baba.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [russia, mythology, folklore, horror]
 excerpt: Third and final part of a feature about Russian horror folktales.

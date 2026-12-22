@@ -5,8 +5,6 @@ featured-image: /books/dasous0.jpg
 featured-image-alt: dasous
 image:
   path: /assets/images/books/dasous0.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [animportantbook]
 excerpt: Children's scientific books done right

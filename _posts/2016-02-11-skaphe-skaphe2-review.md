@@ -5,8 +5,6 @@ featured-image: /music/skaphe.jpg
 featured-image-alt: skaphe
 image:
   path: /assets/images/music/skaphe.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, iceland, 2016]
 excerpt: The audio equivalent of fever mentality, an excellent specimen of contemporary black metal.

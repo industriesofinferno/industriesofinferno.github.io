@@ -5,8 +5,6 @@ featured-image: /music/funestus.jpg
 featured-image-alt: funestus
 image:
   path: /assets/images/music/funestus.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, chile, 2016]
 excerpt: A demo that creates high expectations about this project, highly recommended for fans of traditional, grim yet atmospheric 90s black metal.

@@ -5,8 +5,6 @@ featured-image: /music/prc3a6ternatura.jpg
 featured-image-alt: prc3a6ternatura
 image:
   path: /assets/images/music/prc3a6ternatura.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2016]
 excerpt: An aesthetic aspect of the poetics of otherworldliness, massive and eerie at the same time.

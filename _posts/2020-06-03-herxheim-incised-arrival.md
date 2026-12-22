@@ -5,8 +5,6 @@ featured-image: /music/incised.jpg
 featured-image-alt: incised
 image:
   path: /assets/images/music/incised.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2020]
 excerpt: Prowling upon some strange corners of the genre’s history, the album deserves the occult characterisation.

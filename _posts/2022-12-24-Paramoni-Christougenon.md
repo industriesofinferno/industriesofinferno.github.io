@@ -5,8 +5,6 @@ featured-image: vdarkages5.jpg
 featured-image-alt: Κλιμακοστάσιο
 image:
   path: /assets/images/vdarkages5.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [folklore, 2022]
 excerpt: Ένα χριστουγεννιάτικο διήγημα

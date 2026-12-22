@@ -5,8 +5,6 @@ featured-image: /music/a3820291102_10.jpg
 featured-image-alt: macabre
 image:
   path: /assets/images/music/a3820291102_10.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, netherlands, 2015]
 excerpt: Not only there is not a filler to be found in this album, but it is almost impossible to find a single weak moment; here is magnificence extraordinaire.

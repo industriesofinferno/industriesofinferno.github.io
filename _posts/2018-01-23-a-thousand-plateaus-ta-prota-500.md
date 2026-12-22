@@ -5,8 +5,6 @@ featured-image: rhizome.jpg
 featured-image-alt: rhizome
 image:
   path: /assets/images/rhizome.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [philosophy]
 excerpt: Απόπειρα καταγραφής της εμπειρίας μισής ανάγνωσης των Χίλιων Πλατώ.

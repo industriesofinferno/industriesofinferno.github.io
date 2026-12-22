@@ -5,8 +5,6 @@ featured-image: /books/allokotos.jpg
 featured-image-alt: Αλλόκοτος ελληνισμός
 image:
   path: /assets/images/books/allokotos.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [philosophy, history, 2025]
 excerpt: Για το ιστορικό και φιλοσοφικό έργο του Νικήτα Σινιόσογλου «Αλλόκοτος ελληνισμός».

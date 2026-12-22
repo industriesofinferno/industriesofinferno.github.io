@@ -5,8 +5,6 @@ featured-image: /folklore/spider1.jpg
 featured-image-alt: spider1
 image:
   path: /assets/images/folklore/spider1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff, bestiary]
 excerpt: The gameable version of a folklore being.

@@ -5,8 +5,6 @@ featured-image: /trpg/Johann_Balthasar_Probst_001.jpg
 featured-image-alt: Johann_Balthasar_Probst_001
 image:
   path: /assets/images/trpg/Johann_Balthasar_Probst_001.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff, bestiary]
 excerpt: The gameable version of a folklore creature.

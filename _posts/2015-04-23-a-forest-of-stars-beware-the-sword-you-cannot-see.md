@@ -5,8 +5,6 @@ featured-image: /music/aforestofstars.jpg
 featured-image-alt: aforestofstars
 image:
   path: /assets/images/music/aforestofstars.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, uk, 2015]
 excerpt: Υπακούει πιστά στο βικτωριανό, αλλόκοσμο, και παραμυθένιο όραμα της μπάντας – το άλμπουμ διαβάζεται σαν παλιό, καλό βιβλίο.

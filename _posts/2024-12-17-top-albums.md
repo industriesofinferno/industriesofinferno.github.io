@@ -5,8 +5,6 @@ featured-image: /music/Top202024.jpg
 featured-image-alt: Top202024
 image:
   path: /assets/images/music/Top202024.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [lists, 2024]
 excerpt: Οι κορυφαίες μουσικές κυκλοφορίες για φέτος

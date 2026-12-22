@@ -5,8 +5,6 @@ featured-image: /trpg/selas.jpg
 featured-image-alt: selas
 image:
   path: /assets/images/trpg/selas.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff, bestiary]
 excerpt: The gameable version of a folklore creature.

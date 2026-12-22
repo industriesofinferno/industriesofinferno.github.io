@@ -5,8 +5,6 @@ featured-image: /music/a2002165649_10.jpg
 featured-image-alt: a2002165649_10
 image:
   path: /assets/images/music/a2002165649_10.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, finland, 2019]
 excerpt: Kind of a tour-de-force of the ideal late ’90s Norse sound, like Tsjuder had done in Desert Northern Hell.

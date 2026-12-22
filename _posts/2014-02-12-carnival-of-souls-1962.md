@@ -5,8 +5,6 @@ featured-image: /films/carnival1.jpeg
 featured-image-alt: Carnival of Souls cover
 image:
   path: /assets/images/films/carnival1.jpeg
-  height: 100
-  width: 100
 categories: [movies]
 tags:  [horror, 1962]
 excerpt: Ένα μνημείο εξπρεσιονιστικής τέχνης που έχει στιγματίσει, μεταξύ άλλων το ΄80s darkwave κίνημα, μέσω της αισθητικής του.

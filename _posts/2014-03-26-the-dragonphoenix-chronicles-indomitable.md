@@ -5,8 +5,6 @@ featured-image: /films/drakophe.jpg
 featured-image-alt: Dragonphoenix cover
 image:
   path: /assets/images/films/drakophe.jpg
-  height: 100
-  width: 100
 categories: [movies]
 tags:  [fantasy, 2013]
 excerpt: Ο Αδάμαστος είναι μια ταινία για όσους έχουμε μεγαλώσει με Κόναν, με αισθητική δεύτερης έκδοσης Ad&d, με Fafhrd και Grey Mouser, με τα λοιπά αριστουργήματα της sword&sorcery.

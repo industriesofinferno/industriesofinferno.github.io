@@ -5,8 +5,6 @@ featured-image: /films/vvitchposter.jpg
 featured-image-alt: vvitchposter
 image:
   path: /assets/films/vvitchposter.jpg
-  height: 100
-  width: 100
 categories: [movies]
 tags:  [horror, folklore, 2015]
 excerpt: A film of delightfully disturbing content, an ode to folklore countryside horror, the movie equivalent of a candle in the middle of darkness

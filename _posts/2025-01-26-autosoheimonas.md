@@ -5,8 +5,6 @@ featured-image: /books/autosoheimonas.jpg
 featured-image-alt: Αυτός ο χειμώνας
 image:
   path: /assets/images/books/autosoheimonas.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, 2024]
 excerpt: Για το πιο πρόσφατο βιβλίο του Δημήτρη Καρακίτσου, Αυτός ο χειμώνας.

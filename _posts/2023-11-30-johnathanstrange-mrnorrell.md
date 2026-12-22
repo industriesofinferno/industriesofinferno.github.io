@@ -5,8 +5,6 @@ featured-image: /books/jstramrnorr1.jpg
 featured-image-alt: jstramrnorr1
 image:
   path: /assets/images/books/jstramrnorr1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [animportantbook, folklore, 2004]
 excerpt: Η επιστροφή της μαγείας

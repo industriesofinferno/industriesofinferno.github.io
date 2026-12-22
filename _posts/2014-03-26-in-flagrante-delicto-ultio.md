@@ -5,8 +5,6 @@ featured-image: /music/inflagrante.jpg
 featured-image-alt: Ultio cover
 image:
   path: /assets/images/music/inflagrante.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2013]
 excerpt: Ακροβατεί μεταξύ του συνθάτου dungeon ambient και του απειλητικού black metal με ιδιαίτερη φρεσκάδα, και δεν πέφτει στην παγίδα του παραπληγικού depressive black.

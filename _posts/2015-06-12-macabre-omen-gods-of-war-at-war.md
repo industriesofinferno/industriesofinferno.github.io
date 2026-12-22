@@ -5,8 +5,6 @@ featured-image: /music/macabre.jpg
 featured-image-alt: macabre
 image:
   path: /assets/images/music/macabre.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2015]
 excerpt: Not only there is not a filler to be found in this album, but it is almost impossible to find a single weak moment; here is magnificence extraordinaire.

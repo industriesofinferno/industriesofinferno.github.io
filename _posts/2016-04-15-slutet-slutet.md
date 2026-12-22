@@ -5,8 +5,6 @@ featured-image: /music/slutet.jpg
 featured-image-alt: slutet
 image:
   path: /assets/images/music/slutet.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, sweden, 2016]
 excerpt: Aphorisms that manage to absorb the listener in a ritual-like fashion.

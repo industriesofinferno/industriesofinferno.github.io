@@ -5,8 +5,6 @@ featured-image: /music/circle-of-leth_inside.jpg
 featured-image-alt: Circle of Leth cover
 image:
   path: /assets/images/music/circle-of-leth_inside.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, norway, 1994]
 excerpt: Κατάφεραν σε μισή ώρα μουσικής να δημιουργήσουν κάτι πρωτότυπο, ένα avant-garde θησαυρό, ο οποίος δεν αγγίχτηκε από πολλούς, ούτε σαν επιρροή, ούτε σαν άκουσμα.

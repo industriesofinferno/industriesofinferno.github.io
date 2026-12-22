@@ -5,8 +5,6 @@ featured-image: SLNSW.jpg
 featured-image-alt: Νεκροταφείο Σίδνεϋ
 image:
   path: /assets/images/SLNSW.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [sydney, 2020]
 excerpt: Ένα διήγημα που γράφτηκε κατά την πανδημία του 2020.

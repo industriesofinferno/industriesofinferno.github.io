@@ -5,8 +5,6 @@ featured-image: /videogames/lof/1.jpg
 featured-image-alt: lof
 image:
   path: /assets/images/videogames/lof/1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [adventure games, horror, geography, theory, 2016]
 excerpt: An article concerning meta-thinking in CRPGs - part 1.

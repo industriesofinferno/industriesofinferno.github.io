@@ -5,8 +5,6 @@ featured-image: /books/the-door-to-saturn.jpg
 featured-image-alt: the-door-to-saturn
 image:
   path: /assets/images/books/the-door-to-saturn.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror, fantasy, sci-fi]
 excerpt: Διαβάζοντας τον δεύτερο τόμο με τα άπαντα πεζά του Clark Ashton Smith

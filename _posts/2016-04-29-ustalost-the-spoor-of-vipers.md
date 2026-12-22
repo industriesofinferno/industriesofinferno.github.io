@@ -5,8 +5,6 @@ featured-image: /music/ustalost.jpg
 featured-image-alt: ustalost
 image:
   path: /assets/images/music/ustalost.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2016]
 excerpt: A solid debut which will hopefully turn a tad darker on the next step.

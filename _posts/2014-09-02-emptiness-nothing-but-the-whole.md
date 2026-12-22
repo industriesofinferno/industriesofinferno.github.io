@@ -5,8 +5,6 @@ featured-image: /music/emptiness.jpg
 featured-image-alt: emptiness
 image:
   path: /assets/images/music/emptiness.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, belgium, 2014]
 excerpt: A work of art teeming with originality, coiling inside the listener’s brain, feeding on his fears and anxieties.

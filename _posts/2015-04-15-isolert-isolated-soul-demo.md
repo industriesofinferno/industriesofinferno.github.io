@@ -5,8 +5,6 @@ featured-image: /music/isolert.jpg
 featured-image-alt: Isolated Soul
 image:
   path: /assets/images/music/isolert.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2015]
 excerpt: A somewhat rushed release, that nevertheless creates promises about the future

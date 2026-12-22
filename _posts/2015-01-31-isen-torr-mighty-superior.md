@@ -5,8 +5,6 @@ featured-image: /music/isentorr.jpg
 featured-image-alt: isentorr
 image:
   path: /assets/images/music/isentorr.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [epic metal, uk, 2004]
 excerpt: Κιθάρες πολεμικές, ροές με την ταχύτητα κολλημένη στην marching σταθερά ενός εκστρατεύοντος γεμάτο ελπίδα τάγματος.

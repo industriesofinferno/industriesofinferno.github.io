@@ -5,8 +5,6 @@ featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:
   path: /assets/images/mistforest1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, lists]
 excerpt: A list of 15 albums -released from relatively well-known black metal bands- which surpassed in quality their debut predecessors.

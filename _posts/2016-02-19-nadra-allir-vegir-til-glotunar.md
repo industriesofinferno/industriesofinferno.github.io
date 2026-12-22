@@ -5,8 +5,6 @@ featured-image: /music/allir.jpg
 featured-image-alt: allir
 image:
   path: /assets/images/music/allir.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, iceland, 2016]
 excerpt: A Nocturnal Emanation is a release with somnambulistic themes, grand sweeping atmospheres, a gnarled expedition into nocturnal mysteries.

@@ -5,8 +5,6 @@ featured-image: /music/Knoest-Dag-01.jpg
 featured-image-alt: Knoest-Dag-01
 image:
   path: /assets/images/music/Knoest-Dag-01.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, netherlands, 2019]
 excerpt: Graced with an good baritone frontman who raises the majestic and emotional bar, the album captures in a skilled way the spirit of forest wandering.

@@ -5,8 +5,6 @@ featured-image: /music/blswthatt.jpg
 featured-image-alt: testofme
 image:
   path: /assets/images/music/blswthatt.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [epic metal, greece, 2020]
 excerpt: An amazing release whose short duration creates a ravenous anticipation for a full-length successor.

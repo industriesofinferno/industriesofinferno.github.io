@@ -5,8 +5,6 @@ featured-image: /music/grimoire.jpg
 featured-image-alt: grimoire
 image:
   path: /assets/images/music/grimoire.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, canada, iceland, greece, 2015]
 excerpt: 4 notable 2015 releases

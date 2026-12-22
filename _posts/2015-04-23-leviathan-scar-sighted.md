@@ -5,8 +5,6 @@ featured-image: /music/scarsighted.jpg
 featured-image-alt: scarsighted
 image:
   path: /assets/images/music/scarsighted.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2015]
 excerpt: Μια στιβαρή επιστροφή των Leviathan στις Moribund δόξες.

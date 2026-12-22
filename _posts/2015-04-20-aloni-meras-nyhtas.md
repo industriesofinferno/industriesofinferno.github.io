@@ -5,8 +5,6 @@ featured-image: kornfeld_im_mondenschein.jpg
 featured-image-alt: kornfeld_im_mondenschein
 image:
   path: /assets/images/kornfeld_im_mondenschein.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [2015]
 excerpt: Μια ιστορία που πήρε την τρίτη θέση στο διαγωνισμό μίνι κειμένου The Way to Fantasticon 2015, με θέμα «στο παλιό αλώνι»

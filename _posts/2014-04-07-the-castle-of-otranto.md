@@ -5,8 +5,6 @@ featured-image: /books/otranto1.jpg
 featured-image-alt: Otranto
 image:
   path: /assets/images/books/otranto1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [horror]
 excerpt: Μια ματιά σε ένα ιστορικό ανάγνωσμα το οποίο ουσιαστικά δημιούργησε το γοτθικό τρόμο

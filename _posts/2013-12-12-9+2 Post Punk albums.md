@@ -5,8 +5,6 @@ featured-image: batcave.jpg
 featured-image-alt: batcave logo
 image:
   path: /assets/images/batcave.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [post punk, gothic, lists]
 excerpt: A list of 11 essential post-punk albums.

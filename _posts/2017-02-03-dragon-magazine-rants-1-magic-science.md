@@ -5,8 +5,6 @@ featured-image: /trpg/dragonmagazine1.jpg
 featured-image-alt: dragonmagazine1
 image:
   path: /assets/images/trpg/dragonmagazine1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, dragon magazine, theory, 2017]
 excerpt: Musings on subjects raised by reading Dragon Magazine issues.

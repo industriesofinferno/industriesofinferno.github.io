@@ -5,8 +5,6 @@ featured-image: /folklore/11127132543_6aea4435a0_o.jpg
 featured-image-alt: 11127132543_6aea4435a0_o.
 image:
   path: /assets/images/folklore/11127132543_6aea4435a0_o.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff]
 excerpt: The gameable version of a folklore spell.

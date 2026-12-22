@@ -5,8 +5,6 @@ featured-image: /books/florencebl.jpg
 featured-image-alt: florenceblood
 image:
   path: /assets/images/books/florencebl.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, 2023]
 excerpt: Ένας άτλαντας για μια Ευρώπη στις παρυφές της ιστορίας και του μύθου

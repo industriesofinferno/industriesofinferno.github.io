@@ -5,8 +5,6 @@ featured-image: preng1.jpg
 featured-image-alt: Stories
 image:
   path: /assets/images/preng1.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [theory, 2015]
 excerpt: Musings about stories

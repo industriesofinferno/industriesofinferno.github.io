@@ -5,8 +5,6 @@ featured-image: /films/gs-header2.jpg
 featured-image-alt: gs-header2
 image:
   path: /assets/images/films/gs-header2.jpg
-  height: 100
-  width: 100
 categories: [movies]
 tags:  [sci-fi, 2016]
 excerpt: 

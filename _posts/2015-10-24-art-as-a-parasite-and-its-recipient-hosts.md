@@ -5,8 +5,6 @@ featured-image: cabinet.jpg
 featured-image-alt: cabinet
 image:
   path: /assets/images/cabinet.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [theory, 2015]
 excerpt: Musings on Art.

@@ -5,8 +5,6 @@ featured-image: malokarpatan.jpg
 featured-image-alt: testofme
 image:
   path: /assets/images/malokarpatan.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, slovakia, 2020]
 excerpt: Steeped with epicness and whimsicality -as the best of tales are supposed to be- this is authentic folklore metal at its finest.

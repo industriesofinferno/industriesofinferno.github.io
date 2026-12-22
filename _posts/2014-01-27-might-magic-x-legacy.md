@@ -5,8 +5,6 @@ featured-image: /videogames/mmxlegacy/mmxlegacy.jpg
 featured-image-alt: mmxlegacy cover
 image:
   path: /assets/images/videogames/mmxlegacy/mmxlegacy.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [crpg, 2014]
 excerpt: Ένας ακατέργαστος ημιπολύτιμος λίθος

@@ -5,8 +5,6 @@ featured-image: /films/doctor-who-tardis-wallpaper-hd.jpg
 featured-image-alt: doctor-who-tardis
 image:
   path: /assets/images/films/doctor-who-tardis-wallpaper-hd.jpg
-  height: 100
-  width: 100
 categories: [movies]
 tags:  [sci-fi, uk, tv, 2005]
 excerpt: Doctor Who επεισόδια, Season 3

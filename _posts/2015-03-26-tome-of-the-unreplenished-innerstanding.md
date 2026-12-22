@@ -5,8 +5,6 @@ featured-image: /music/ivr039_tome_of_the_unreplenished_front_cover.jpg
 featured-image-alt: Innerstanding
 image:
   path: /assets/images/music/ivr039_tome_of_the_unreplenished_front_cover.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, cyprus, 2015]
 excerpt: A record instrumental in its core, it is recommended for those into vividly sonicspacing atmospheric music.

@@ -5,8 +5,6 @@ featured-image: wraith.jpg
 featured-image-alt: wraith
 image:
   path: /assets/images/wraith.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [2007]
 excerpt: Ένα διήγημα που εκδόθηκε στη συλλογή διηγημάτων Θρύλοι του Σύμπαντος Ι, Εκδόσεις Συμπαντικές Διαδρομές, το 2007.

@@ -5,8 +5,6 @@ featured-image: /folklore/boris_karloff.jpg
 featured-image-alt: boris_karloff
 image:
   path: /assets/images/folklore/boris_karloff.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [folklore, horror, bestiary]
 excerpt: Concerning vampires.

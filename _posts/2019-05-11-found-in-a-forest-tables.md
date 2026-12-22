@@ -5,8 +5,6 @@ featured-image: /trpg/Ookawa.jpg
 featured-image-alt: Ookawa
 image:
   path: /assets/images/trpg/Ookawa.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [trpg, rpg, tables, dm-stuff]
 excerpt: Tables I created for forests with a folk/mythological atmosphere.

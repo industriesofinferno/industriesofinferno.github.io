@@ -5,8 +5,6 @@ featured-image: /books/tolkien1.jpg
 featured-image-alt: tolkien1.jpg
 image:
   path: /assets/images/books/tolkien1.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [tolkien]
 excerpt: Ο Τόλκιν γράφει για την Απόδραση στη λογοτεχνία

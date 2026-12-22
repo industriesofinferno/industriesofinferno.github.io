@@ -5,8 +5,6 @@ featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:
   path: /assets/images/mistforest1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, lists]
 excerpt: Το πέμπτο και τελευταίο μέρος του αφιερώματος στο παγανιστικό black metal

@@ -5,8 +5,6 @@ featured-image: /music/isolert1.jpg
 featured-image-alt: kaffaljisolert1idhma
 image:
   path: /assets/images/music/isolert1.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2016]
 excerpt: Isolert kicks off its formal discography with a very good album, steeped in the genre’s tradition.

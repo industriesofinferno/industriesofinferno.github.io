@@ -5,8 +5,6 @@ featured-image: 0182.jpg
 featured-image-alt: 0182
 image:
   path: /assets/images/0182.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [sydney,  2012 ]
 excerpt: Ένα διήγημα που εκδόθηκε το 2012 στη συλλογή Θρύλοι του Σύμπαντος 2, εκδόσεις Συμπαντικές Διαδρομές.

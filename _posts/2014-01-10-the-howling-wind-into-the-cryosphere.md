@@ -5,8 +5,6 @@ featured-image: /music/cryosphere.jpg
 featured-image-alt: cryosphere cover
 image:
   path: /assets/images/music/cryosphere.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2010]
 excerpt: Υπνωτικές μελωδίες πάνω απ’όλα, και κάποια εύστοχα σόλο να δίνουν το τελειωτικό βάρος στο συνειδητό. Δίσκος περιηγητικός.

@@ -5,8 +5,6 @@ featured-image: /folklore/slavic_mythology___leszy_by_masiani-d6bxjgn.jpg
 featured-image-alt: slavic_mythology___leszy_by_masiani
 image:
   path: /assets/images/folklore/slavic_mythology___leszy_by_masiani-d6bxjgn.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [russia, mythology, folklore, horror]
 excerpt: Second part of a feature about Russian horror folktales.

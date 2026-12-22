@@ -5,8 +5,6 @@ featured-image: /videogames/moebius/moeb.png
 featured-image-alt: Moebius cover
 image:
   path: /assets/images/videogames/moebius/moeb.png
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [adventure games, 2014]
 excerpt: Το στραβοπάτημα της Jane Jensen

@@ -5,8 +5,6 @@ featured-image: /films/for1.jpg
 featured-image-alt: Συντροφιά του Δαχτυλιδιού
 image:
   path: /assets/images/films/for1.jpg
-  height: 100
-  width: 100
 categories: [movies]
 tags:  [films, 2001]
 excerpt: Με αφορμή τα 25 χρόνια από την κυκλοφορία της Συντροφιάς του Δαχτυλιδιού

@@ -5,8 +5,6 @@ featured-image: flammarion.jpg
 featured-image-alt: skala1
 image:
   path: /assets/images/flammarion.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [crpg, rpg, theory, 2015]
 excerpt: An article concerning meta-thinking in CRPGs - part 1.

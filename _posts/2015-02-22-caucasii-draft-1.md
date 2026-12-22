@@ -5,8 +5,6 @@ featured-image: viy.jpg
 featured-image-alt: viy
 image:
   path: /assets/images/viy.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [2015]
 excerpt: Πρώτο draft μιας ιστορίας στον Καύκασο

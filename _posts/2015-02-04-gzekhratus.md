@@ -5,8 +5,6 @@ featured-image: /music/gzekhratus.jpg
 featured-image-alt: gzekhratus
 image:
   path: /assets/images/music/gzekhratus.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, spain]
 author: Athotep

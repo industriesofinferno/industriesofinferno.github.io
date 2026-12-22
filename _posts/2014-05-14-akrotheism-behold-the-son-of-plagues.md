@@ -5,8 +5,6 @@ featured-image: /music/behold-the-son-of-plagues.jpg
 featured-image-alt: Behold the Son of Plagues cover
 image:
   path: /assets/images/music/behold-the-son-of-plagues.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2014]
 excerpt: Ένας πολύ ευχάριστος δίσκος, απολαυστικός και με μια φρεσκάδα που μου είχε λείψει.

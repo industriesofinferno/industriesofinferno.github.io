@@ -5,8 +5,6 @@ featured-image: /books/dersuuzala.jpg
 featured-image-alt: Ντερσού Ουζαλά
 image:
   path: /assets/images/books/dersuuzala.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [travelogues, 2019]
 excerpt: Εξερευνητική λογοτεχνία στα καλύτερά της

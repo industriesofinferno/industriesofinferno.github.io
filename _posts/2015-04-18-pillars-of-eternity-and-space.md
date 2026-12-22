@@ -5,8 +5,6 @@ featured-image: /videogames/pillars/i1.jpg
 featured-image-alt: Pillars
 image:
   path: /assets/images/videogames/pillars/i1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [crpg, geography, 2015]
 excerpt: Χώρος και ηλεκτρονικά RPG με αφορμή το καταπληκτικό Pillars of Eternity. 

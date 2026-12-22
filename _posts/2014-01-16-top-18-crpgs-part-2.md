@@ -5,8 +5,6 @@ featured-image: elmore.jpg
 featured-image-alt: fellowship of the lance
 image:
   path: /assets/images/elmore.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [crpg, lists]
 excerpt: Το δεύτερο μέρος του αφιερώματος στα αγαπημένα μου CRPGs

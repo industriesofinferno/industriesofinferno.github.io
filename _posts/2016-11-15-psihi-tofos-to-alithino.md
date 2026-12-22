@@ -5,8 +5,6 @@ featured-image: /music/fosalth.jpg
 featured-image-alt: fosalth
 image:
   path: /assets/images/music/fosalth.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, greece, 2016]
 excerpt: Καλημέρα Απειλή, καλώς (επαν)ήλθες στο black metal με νυχτερινή φτερούγα για να σβήσεις τα κεριά, για να σαβανώσεις τα μωρά, για να βουτήξεις μέσα στην Παράδοση κάνοντας τα τζάκια να βήχουν σαν φυματικά.

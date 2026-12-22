@@ -5,8 +5,6 @@ featured-image: /music/wanderers.jpg
 featured-image-alt: wanderers
 image:
   path: /assets/images/music/wanderers.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, greece, 2020]
 excerpt: A cosmic journey through the multitude of the planetary aspects.

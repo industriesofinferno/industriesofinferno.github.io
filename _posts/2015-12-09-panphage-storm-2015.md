@@ -5,8 +5,6 @@ featured-image: /music/storm.jpg
 featured-image-alt: storm
 image:
   path: /assets/images/music/storm.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, sweden, 2015]
 excerpt: 

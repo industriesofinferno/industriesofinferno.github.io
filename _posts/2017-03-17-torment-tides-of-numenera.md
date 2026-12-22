@@ -5,8 +5,6 @@ featured-image: /videogames/numenera/torment1.jpg
 featured-image-alt: torment1
 image:
   path: /assets/images/videogames/numenera/torment1.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [crpg, 2017]
 excerpt: T:TON is a sprawling modular interactive narrative, a rough glimpse towards a possibility of what a combat-less cRPG could look like.

@@ -5,8 +5,6 @@ featured-image: /music/vivus.jpg
 featured-image-alt: Einkehr
 image:
   path: /assets/images/music/vivus.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, germany, 2015]
 excerpt: Οι Grifteskymfning έχουν ήδη αφήσει το στίγμα τους στην Σκανδιναβία των late 00’s/early10’s.

@@ -5,8 +5,6 @@ featured-image: cavekey.jpg
 featured-image-alt: cavekey
 image:
   path: /assets/images/cavekey.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [folklore, horror]
 excerpt: An article about keyholes and their uncanniness, part 1.

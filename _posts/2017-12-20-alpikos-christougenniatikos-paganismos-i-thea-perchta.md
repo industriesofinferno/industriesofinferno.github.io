@@ -5,8 +5,6 @@ featured-image: /folklore/masopust_drc5bec3adme_10.jpg
 featured-image-alt: masopust_drc5bec3adme_10
 image:
   path: /assets/images/folklore/masopust_drc5bec3adme_10.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [folklore, mythology]
 excerpt: Η θεά Πέρχτα στην Κεντρική Ευρώπη

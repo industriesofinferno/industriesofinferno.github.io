@@ -5,8 +5,6 @@ featured-image: /music/nettlecarrier.jpg
 featured-image-alt: Black Coffin Rites
 image:
   path: /assets/images/music/nettlecarrier.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, norway, 2015]
 excerpt: Το πιο πρόσφατο άρτιο δείγμα μιας σκηνής που αρνείται πεισματικά να παραδώσει τα όπλα, παρά τη μετακίνηση της καινοτομίας σε άλλες γεωγραφικές συντεταγμένες.

@@ -5,8 +5,6 @@ featured-image: north_america_1797.jpg
 featured-image-alt: north_america_1797
 image:
   path: /assets/images/north_america_1797
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [anthropology]
 excerpt: An anthropological curio.

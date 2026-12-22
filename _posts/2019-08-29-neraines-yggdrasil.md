@@ -5,8 +5,6 @@ featured-image: /music/neraines.jpg
 featured-image-alt: neraines
 image:
   path: /assets/images/music/neraines.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, USA, 2019]
 excerpt: Pagan instrumental black metal

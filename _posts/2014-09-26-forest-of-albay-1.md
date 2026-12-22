@@ -5,8 +5,6 @@ featured-image: fer.jpg
 featured-image-alt: markelesi
 image:
   path: /assets/images/fer.jpg
-  height: 100
-  width: 100
 categories: [short-stories]
 tags:  [2013]
 excerpt: Πρώτο μέρος της νοβελέτας Δάσος του Άλμπεϊ

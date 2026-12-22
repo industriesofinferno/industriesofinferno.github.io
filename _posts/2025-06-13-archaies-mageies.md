@@ -5,8 +5,6 @@ featured-image: /books/archaiesmageies.jpeg
 featured-image-alt: αρχαίες μαγείες
 image:
   path: /assets/images/books/archaiesmageies.jpeg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, horror, 2025]
 excerpt: Για τη συλλογή διηγημάτων του Άλτζερνον Μπλάκγουντ με πρωταγωνιστή τον Τζον Σάιλενς.

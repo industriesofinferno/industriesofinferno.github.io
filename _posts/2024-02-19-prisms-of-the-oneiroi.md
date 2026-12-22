@@ -5,8 +5,6 @@ featured-image: /books/prismsoneiroi.jpg
 featured-image-alt: prismsoneiroi
 image:
   path: /assets/images/books/prismsoneiroi.jpg
-  height: 100
-  width: 100
 categories: [books]
 tags:  [fiction, folklore, 2023]
 excerpt: A solid collection of weird, folklore-tinged stories

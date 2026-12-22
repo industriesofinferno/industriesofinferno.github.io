@@ -5,8 +5,6 @@ featured-image: /music/Widrstand.jpg
 featured-image-alt: Widrstand cover
 image:
   path: /assets/images/music/Widrstand.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, switzerland, 2012]
 excerpt: Η ακρόαση του Widrstand είναι εμπειρία που μας γυρνά ευχάριστα πολλά χρόνια πίσω, σε μια πιο αθώα εποχή του black metal.  

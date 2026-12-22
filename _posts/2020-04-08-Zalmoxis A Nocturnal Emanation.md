@@ -5,8 +5,6 @@ featured-image: /music/zalmoxis.jpg
 featured-image-alt: zalmoxis
 image:
   path: /assets/images/music/zalmoxis.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, germany, 2020]
 excerpt: A Nocturnal Emanation is a release with somnambulistic themes, grand sweeping atmospheres, a gnarled expedition into nocturnal mysteries.

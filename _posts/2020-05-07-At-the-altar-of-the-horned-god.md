@@ -5,8 +5,6 @@ featured-image: 183796.jpg
 featured-image-alt: album cover
 image:
   path: /assets/images/183796.jpg
-  height: 100
-  width: 100
 categories: [music]
 tags:  [black metal, spain, 2020]
 excerpt: A rich, diverse album transcending genres and discarding traditional structure, earning with its sword the avant-garde descriptor.

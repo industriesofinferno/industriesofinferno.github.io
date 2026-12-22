@@ -5,8 +5,6 @@ featured-image: coliseum.jpg
 featured-image-alt: coliseum
 image:
   path: /assets/images/coliseum.jpg
-  height: 100
-  width: 100
 categories: [misc]
 tags:  [folklore, horror, occult]
 excerpt: 

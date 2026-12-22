@@ -5,8 +5,6 @@ featured-image: /videogames/ddungeoncover.jpg
 featured-image-alt: ddungeoncover
 image:
   path: /assets/images/videogames/ddungeoncover.jpg
-  height: 100
-  width: 100
 categories: [gaming]
 tags:  [crpg, 2015]
 excerpt: Το Darkest Dungeon προσφέρει μια ανάσα πρωτοτυπίας στο είδος των rogue-like RPG, προβάλλοντας σε τόσο μεγάλο βαθμό τον ψυχολογικό κόσμο των χαρακτήρων του, αλλά και του ίδιου του παίκτη.
