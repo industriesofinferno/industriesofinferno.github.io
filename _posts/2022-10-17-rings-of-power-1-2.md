@@ -5,8 +5,6 @@ featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:
   path: /assets/images/tv/roptitle.jpg
-  height: 200
-  width: 200
 categories: [movies]
 tags:  [fantasy, tolkien, rings of power]
 excerpt: Σημειώσεις για τα δύο πρώτα επεισόδια του Rings of Power

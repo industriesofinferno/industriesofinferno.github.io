@@ -5,8 +5,6 @@ featured-image: /books/valerieinsole.jpg
 featured-image-alt: valerieinsole
 image:
   path: /assets/images/books/valerieinsole.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [horror, weird, colin insole]
 excerpt: About Colin Insole's latest short story collection.

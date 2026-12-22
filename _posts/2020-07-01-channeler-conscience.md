@@ -5,8 +5,6 @@ featured-image: /music/conscience.jpg
 featured-image-alt: conscience
 image:
   path: /assets/images/music/conscience.jpg
-  height: 200
-  width: 200
 categories: [music]
 tags:  [black metal, greece, 2020]
 excerpt: Well-crafted and passionate raw black metal that feels arcane, presenting the listener with vistas of otherworldly beauty.

@@ -5,8 +5,6 @@ featured-image: michael-thompson-beacons.jpg
 featured-image-alt: michael-thompson-beacons
 image:
   path: /assets/images/michael-thompson-beacons.jpg
-  height: 200
-  width: 200
 categories: [misc]
 tags:  [history, byzantium]
 excerpt: Μια πολύ μικρή παρουσίαση ενός βυζαντινού προειδοποιητικού συστήματος

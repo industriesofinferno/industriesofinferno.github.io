@@ -5,8 +5,6 @@ featured-image: cthl.jpg
 featured-image-alt: cthl
 image:
   path: /assets/images/cthl.jpg
-  height: 200
-  width: 200
 categories: [misc]
 tags:  [language]
 excerpt: A collection of imaginary words

@@ -5,8 +5,6 @@ featured-image: /books/twotowers/twotowersjohnhowe.jpg
 featured-image-alt: twotowersjohnhowe
 image:
   path: /assets/images/books/twotowers/twotowersjohnhowe.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [fantasy, tolkien]
 excerpt: Κάποια πράγματα, με αφορμή την πρόσφατη ανάγνωση των Δύο Πύργων

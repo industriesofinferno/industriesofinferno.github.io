@@ -5,8 +5,6 @@ featured-image: /books/lovecraft.jpg
 featured-image-alt: lovecraft
 image:
   path: /assets/images/books/lovecraft.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [horror, lovecraft]
 excerpt: Re-reading H.P. Lovecraft's works

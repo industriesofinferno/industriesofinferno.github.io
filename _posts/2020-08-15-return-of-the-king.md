@@ -5,8 +5,6 @@ featured-image: /books/returnking/retking.jpg
 featured-image-alt: retking
 image:
   path: /assets/images/books/returnking/retking.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [fantasy, tolkien]
 excerpt: Κάποια πράγματα, με αφορμή την πρόσφατη ανάγνωση της Επιστροφής του Βασιλιά

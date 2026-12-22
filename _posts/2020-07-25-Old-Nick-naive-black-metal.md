@@ -5,8 +5,6 @@ featured-image: /music/witchlymph.jpg
 featured-image-alt: witchlymph
 image:
   path: /assets/images/music/witchlymph.jpg
-  height: 200
-  width: 200
 categories: [music]
 tags:  [black metal, USA, 2020]
 excerpt: Δίχως να βαρύνονται από τα δεσμά της σοβαρότητας, οι Old Nick είναι μια όαση που θα ξεδιψάσει όσους ανακάλυψαν στο black metal ένα καταφύγιο από την κυρίαρχη πραγματικότητα αλλά και ένα όπλο ενάντια σε αυτήν.

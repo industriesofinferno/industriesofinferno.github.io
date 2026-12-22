@@ -5,8 +5,6 @@ featured-image: /music/deaddoghowl.jpg
 featured-image-alt: deaddoghowl
 image:
   path: /assets/images/music/deaddoghowl.jpg
-  height: 200
-  width: 200
 categories: [music]
 tags:  [black metal, 2021]
 excerpt: Δίσκος γι’ αυτούς που αναζητούν βαθιές σπηλιές για να ονειρευτούν ακυκλοφόρητο υλικό των πρώιμων Necromantia.

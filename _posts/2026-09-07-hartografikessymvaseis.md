@@ -5,8 +5,6 @@ featured-image: /geography/watersheds.jpg
 featured-image-alt: watersheds
 image:
   path: /assets/images/geography/watersheds.jpg
-  height: 200
-  width: 200
 categories: [misc]
 tags:  [geography]
 excerpt: 9 ανορθόδοξοι χάρτες

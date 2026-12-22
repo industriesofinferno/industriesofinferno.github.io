@@ -5,8 +5,6 @@ featured-image: /books/theocomicdombanner.jpg
 featured-image-alt: theocomicdombanner
 image:
   path: /assets/images/books/theocomicdombanner.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [horror, prasidis]
 excerpt: A grim, innovative, and utterly metal addition to the Dracula corpus.

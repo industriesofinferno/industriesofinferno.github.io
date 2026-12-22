@@ -5,8 +5,6 @@ featured-image: /books/aickman.jpg
 featured-image-alt: aickman
 image:
   path: /assets/images/books/aickman.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [horror, robert aickman]
 excerpt: Concerning Robert Aickman's writing and his first short story collection.

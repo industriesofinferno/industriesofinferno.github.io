@@ -5,8 +5,6 @@ featured-image: /music/obskuritatemhronika.jpg
 featured-image-alt: obskuritatemhronika
 image:
   path: /assets/images/music/obskuritatemhronika.jpg
-  height: 200
-  width: 200
 categories: [music]
 tags:  [black metal, bosnia, 2020]
 excerpt: An album full of spectral gliding iconography, in Hronika iz mraka the ugliness of decay meets the beauty of decadence and the mania of divine dementia flickers through thick twilight.

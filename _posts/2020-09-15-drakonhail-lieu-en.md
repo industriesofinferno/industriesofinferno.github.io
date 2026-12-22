@@ -5,8 +5,6 @@ featured-image: /music/drakonhaillieu.jpg
 featured-image-alt: drakonhaillieu
 image:
   path: /assets/images/music/drakonhaillieu.jpg
-  height: 200
-  width: 200
 categories: [music]
 tags:  [black metal, france, 2020]
 excerpt: Blending the line between black metal και dark ambient, this demo reveals a spontaneous immersion in the otherworldly principles of both genres’ spirit.

@@ -5,8 +5,6 @@ featured-image: /books/voutiras.jpg
 featured-image-alt: voutiras
 image:
   path: /assets/images/books/voutiras.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [horror, weird, βουτυράς]
 excerpt: Ελληνικό λογοτεχνία του παράδοξου από τις αρχές του εικοστού αιώνα

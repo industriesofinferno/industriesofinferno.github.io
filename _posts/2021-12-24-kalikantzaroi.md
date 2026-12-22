@@ -5,8 +5,6 @@ featured-image: /folklore/kallikazantoroi.jpg
 featured-image-alt: Καλικάντζαροι πριονίζουν
 image:
   path: /assets/images/folklore/kallikazantoroi.jpg
-  height: 200
-  width: 200
 categories: [misc]
 tags:  [folklore]
 excerpt: Μια προσπάθεια για ανίχνευση των κινήτρων για την καθιερωμένη ετήσια ανάβαση των καλικάντζαρων στη γη

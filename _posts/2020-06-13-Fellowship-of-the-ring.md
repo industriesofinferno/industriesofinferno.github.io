@@ -5,8 +5,6 @@ featured-image: /books/for1.jpg
 featured-image-alt: for
 image:
   path: /assets/images/books/for1.jpg
-  height: 200
-  width: 200
 categories: [books]
 tags:  [fantasy, tolkien]
 excerpt: Κάποια πράγματα, με αφορμή την πρόσφατη ανάγνωση της Συντροφιάς του Δαχτυλιδιού
