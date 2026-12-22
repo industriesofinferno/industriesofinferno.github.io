@@ -8,26 +8,9 @@ title: "Search Results"
     {% include navigationlight.html %}
   </div>
   
-  <ul class="flex-grow m-6 pt-48 lg:pt-16" id="search-results"></ul>
+  <ul class="flex-grow m-6 pt-48 lg:pt-24" id="search-results"></ul>
 
 
 </body>
 
-<script>
-  window.store = {
-    {% for post in site.posts %}
-      "{{ post.url | slugify }}": {
-        "title": "{{ post.title | xml_escape }}",
-        "category": "{{ post.category | xml_escape }}",
-        "content": {{ post.excerpt | strip_html | strip_newlines | jsonify }},
-        "url": "{{ post.url | xml_escape }}"
-      }
-      {% unless forloop.last %},{% endunless %}
-    {% endfor %}
-  };
-</script>
-<script src="/assets/js/lunr.js"></script>
 <script src="/assets/js/search.js"></script>
-
-
-
