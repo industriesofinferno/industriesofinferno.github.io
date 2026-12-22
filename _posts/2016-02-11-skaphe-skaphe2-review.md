@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Skáphe – Skáphe² (Fallen Empire Records, 2020)
+title: Skáphe – Skáphe² (Fallen Empire Records, 2020)
 featured-image: /music/skaphe.jpg
 featured-image-alt: skaphe
 image:

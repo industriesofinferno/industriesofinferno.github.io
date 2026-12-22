@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 2015 – Demo, EP, and Split releases Top-10
+title: 2015 – Demo, EP, and Split releases Top-10
 featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:

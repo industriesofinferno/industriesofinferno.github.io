@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Akrotheism – Behold the Son of Plagues (Odium Records, 2014)
+title: Akrotheism – Behold the Son of Plagues (Odium Records, 2014)
 featured-image: /music/behold-the-son-of-plagues.jpg
 featured-image-alt: Behold the Son of Plagues cover
 image:

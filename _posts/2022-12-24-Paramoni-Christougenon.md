@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Παραμονή Χριστουγέννων
+title: Παραμονή Χριστουγέννων
 featured-image: vdarkages5.jpg
 featured-image-alt: Κλιμακοστάσιο
 image:

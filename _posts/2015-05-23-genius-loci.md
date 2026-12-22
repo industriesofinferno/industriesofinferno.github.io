@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Θορυβώδη Απομεινάρια
+title: Θορυβώδη Απομεινάρια
 featured-image: deathripping4.png
 featured-image-alt: deathripping4
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Dead Dog's Howl – Black Circle Transcendency (Fallen Temple, 2021)
+title: Dead Dog's Howl – Black Circle Transcendency (Fallen Temple, 2021)
 featured-image: /music/deaddoghowl.jpg
 featured-image-alt: deaddoghowl
 image:

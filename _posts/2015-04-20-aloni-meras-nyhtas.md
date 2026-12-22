@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Το Αλώνι της Μέρας και της Νύχτας
+title: Το Αλώνι της Μέρας και της Νύχτας
 featured-image: kornfeld_im_mondenschein.jpg
 featured-image-alt: kornfeld_im_mondenschein
 image:

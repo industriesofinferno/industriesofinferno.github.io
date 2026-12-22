@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Grifteskymfning
+title: Grifteskymfning
 featured-image: /music/griftes2.jpg
 featured-image-alt: Grifteskymfning
 image:

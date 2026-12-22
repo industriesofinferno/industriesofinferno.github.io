@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 10 Monster Underworld (#tenmonstersetting)
+title: 10 Monster Underworld (#tenmonstersetting)
 featured-image: /trpg/giants-coffin-1.jpg
 featured-image-alt: giants-coffin-1
 image:

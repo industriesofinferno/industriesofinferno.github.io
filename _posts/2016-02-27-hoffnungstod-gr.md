@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Hoffnungstod (GR)
+title: Hoffnungstod (GR)
 featured-image: wraith.jpg
 featured-image-alt: wraith
 image:

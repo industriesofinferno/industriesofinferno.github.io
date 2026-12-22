@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Concerning Stories (Part 1)
+title: Concerning Stories (Part 1)
 featured-image: preng1.jpg
 featured-image-alt: Stories
 image:

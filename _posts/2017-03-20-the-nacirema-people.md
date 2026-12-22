@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Nacirema people
+title: The Nacirema people
 featured-image: north_america_1797.jpg
 featured-image-alt: north_america_1797
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Clark Ashton Smith Collected Fantasies, vol 4 – The Maze of the Enchanter
+title: Clark Ashton Smith Collected Fantasies, vol 4 – The Maze of the Enchanter
 featured-image: /books/mazeofenchanter.jpg
 featured-image-alt: mazeofenchanter
 image:

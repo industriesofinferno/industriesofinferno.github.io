@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: At the Altar of the Horned God – Through Doors Of Moonlight (I, Voidhanger, 2020)
+title: At the Altar of the Horned God – Through Doors Of Moonlight (I, Voidhanger, 2020)
 featured-image: 183796.jpg
 featured-image-alt: album cover
 image:

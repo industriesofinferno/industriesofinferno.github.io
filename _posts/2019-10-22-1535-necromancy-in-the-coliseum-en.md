@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 1535 - Necromancy in the Coliseum
+title: 1535 - Necromancy in the Coliseum
 featured-image: coliseum.jpg
 featured-image-alt: coliseum
 image:

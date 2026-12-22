@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Four from this year’s Crypt
+title: Four from this year’s Crypt
 featured-image: /music/grimoire.jpg
 featured-image-alt: grimoire
 image:

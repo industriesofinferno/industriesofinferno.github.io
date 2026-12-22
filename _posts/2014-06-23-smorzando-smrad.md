@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Smorzando – Smrad (Midwinter Records, 2008)
+title: Smorzando – Smrad (Midwinter Records, 2008)
 featured-image: /music/smorzando.jpg
 featured-image-alt: Smrad cover
 image:

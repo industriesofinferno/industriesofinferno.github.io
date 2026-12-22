@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Isen Torr – Mighty & Superior (Metal Supremacy, 2004)
+title: Isen Torr – Mighty & Superior (Metal Supremacy, 2004)
 featured-image: /music/isentorr.jpg
 featured-image-alt: isentorr
 image:

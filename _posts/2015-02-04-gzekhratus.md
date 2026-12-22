@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Gzekhratüs
+title: Gzekhratüs
 featured-image: /music/gzekhratus.jpg
 featured-image-alt: gzekhratus
 image:

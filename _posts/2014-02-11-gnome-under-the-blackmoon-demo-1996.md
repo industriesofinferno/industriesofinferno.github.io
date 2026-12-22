@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Gnome – Under the Blackmoon demo (Independent, 1996)
+title: Gnome – Under the Blackmoon demo (Independent, 1996)
 featured-image: /music/gnome1.jpg
 featured-image-alt: Under the Blackmoon cover
 image:

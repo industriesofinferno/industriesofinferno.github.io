@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Malokarpatan – Krupinské Ohne (Invictus, 2020)
+title: Malokarpatan – Krupinské Ohne (Invictus, 2020)
 featured-image: malokarpatan.jpg
 featured-image-alt: testofme
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power, Season 2, Episodes 1,2,3
+title: Rings of Power, Season 2, Episodes 1,2,3
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

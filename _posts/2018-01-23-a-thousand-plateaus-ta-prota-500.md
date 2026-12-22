@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: A Thousand Plateaus – Τα πρώτα 500
+title: A Thousand Plateaus – Τα πρώτα 500
 featured-image: rhizome.jpg
 featured-image-alt: rhizome
 image:

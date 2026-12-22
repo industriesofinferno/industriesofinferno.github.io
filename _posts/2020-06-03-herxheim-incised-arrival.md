@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Herxheim – Incised Arrival (I, Voidhanger/Nuclear War Now, 2020)
+title: Herxheim – Incised Arrival (I, Voidhanger/Nuclear War Now, 2020)
 featured-image: /music/incised.jpg
 featured-image-alt: incised
 image:

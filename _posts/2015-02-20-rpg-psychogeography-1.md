@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: RPG Psychogeography
+title: RPG Psychogeography
 featured-image: elmore.jpg
 featured-image-alt: fellowship of the lance
 image:

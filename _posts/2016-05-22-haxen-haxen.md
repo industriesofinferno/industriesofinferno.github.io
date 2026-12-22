@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Haxen – Haxen (Eternal Death records, 2016)
+title: Haxen – Haxen (Eternal Death records, 2016)
 featured-image: /music/haxen-haxen.jpg
 featured-image-alt: haxen-haxen
 image:

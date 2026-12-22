@@ -17,7 +17,7 @@ title: "Search Results"
   window.store = {
     {% for post in site.posts %}
       "{{ post.url | slugify }}": {
-        "title": "{{ post.real-post-title | xml_escape }}",
+        "title": "{{ post.title | xml_escape }}",
         "category": "{{ post.category | xml_escape }}",
         "content": {{ post.excerpt | strip_html | strip_newlines | jsonify }},
         "url": "{{ post.url | xml_escape }}"

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The notion of Progress & RPG’s (part 1)
+title: The notion of Progress & RPG’s (part 1)
 featured-image: skala1.jpg
 featured-image-alt: skala1
 image:

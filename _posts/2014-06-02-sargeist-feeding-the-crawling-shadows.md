@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Sargeist – Feeding The Crawling Shadows (World Terror Committee, 2014)
+title: Sargeist – Feeding The Crawling Shadows (World Terror Committee, 2014)
 featured-image: /music/sargeist-feeding-the-crawling-shadows.jpg
 featured-image-alt: Behold the Son of Plagues cover
 image:

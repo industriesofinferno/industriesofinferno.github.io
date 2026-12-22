@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Knowledge & Conversation of the Holy Guardian Owls
+title: Knowledge & Conversation of the Holy Guardian Owls
 featured-image: owls.jpg
 featured-image-alt: owls
 image:

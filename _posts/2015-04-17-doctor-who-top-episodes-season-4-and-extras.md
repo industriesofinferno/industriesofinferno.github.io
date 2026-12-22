@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Doctor Who Top Episodes – Season 4
+title: Doctor Who Top Episodes – Season 4
 featured-image: /films/doctor-who-tardis-wallpaper-hd.jpg
 featured-image-alt: doctor-who-tardis
 image:

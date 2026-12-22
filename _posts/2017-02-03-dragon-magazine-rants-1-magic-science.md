@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Dragon Magazine rants 1 – Magic & Science
+title: Dragon Magazine rants 1 – Magic & Science
 featured-image: /trpg/dragonmagazine1.jpg
 featured-image-alt: dragonmagazine1
 image:

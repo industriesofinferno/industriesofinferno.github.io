@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: "Ένα σημαντικό βιβλίο 3: Αστρονομία για παιδιά (Εφρέμ Λεβιτάν)"
+title: "Ένα σημαντικό βιβλίο 3: Αστρονομία για παιδιά (Εφρέμ Λεβιτάν)"
 featured-image: /books/astro1.jpg
 featured-image-alt: astro1
 image:

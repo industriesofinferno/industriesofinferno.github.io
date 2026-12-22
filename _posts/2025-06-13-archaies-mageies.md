@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Τζον Σάιλενς. Αρχαίες μαγείες και άλλες απόκρυφες υποθέσεις 
+title: Τζον Σάιλενς. Αρχαίες μαγείες και άλλες απόκρυφες υποθέσεις 
 featured-image: /books/archaiesmageies.jpeg
 featured-image-alt: αρχαίες μαγείες
 image:

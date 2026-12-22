@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 2024 – Top music releases 
+title: 2024 – Top music releases 
 featured-image: /music/Top202024.jpg
 featured-image-alt: Top202024
 image:

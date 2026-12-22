@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Θορυβώδη Απομεινάρια
+title: Θορυβώδη Απομεινάρια
 featured-image: SLNSW.jpg
 featured-image-alt: Νεκροταφείο Σίδνεϋ
 image:

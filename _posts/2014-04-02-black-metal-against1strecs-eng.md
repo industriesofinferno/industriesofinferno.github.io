@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Black Metal against the “First-Album-Rules-Supreme” Law
+title: Black Metal against the “First-Album-Rules-Supreme” Law
 featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:

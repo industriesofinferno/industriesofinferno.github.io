@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Meta-thinking in CRPGs (Part 1)
+title: Meta-thinking in CRPGs (Part 1)
 featured-image: flammarion.jpg
 featured-image-alt: skala1
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Hæthen – Shaped By Aeolian Winds (Fallen Empire Records, 2015)
+title: Hæthen – Shaped By Aeolian Winds (Fallen Empire Records, 2015)
 featured-image: /music/haethen.jpg
 featured-image-alt: Hæthen
 image:

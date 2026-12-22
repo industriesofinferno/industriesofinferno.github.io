@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Drowning the Light – From the Abyss (Dark Adversary Productions, 2015)
+title: Drowning the Light – From the Abyss (Dark Adversary Productions, 2015)
 featured-image: /music/drowning1.jpg
 featured-image-alt: drowning1
 image:

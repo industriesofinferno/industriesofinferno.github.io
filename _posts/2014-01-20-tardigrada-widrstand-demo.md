@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Tardigrada – Widrstand demo (Fallen Empire, 2012)
+title: Tardigrada – Widrstand demo (Fallen Empire, 2012)
 featured-image: /music/Widrstand.jpg
 featured-image-alt: Widrstand cover
 image:

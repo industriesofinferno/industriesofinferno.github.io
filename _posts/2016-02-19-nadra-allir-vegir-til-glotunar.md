@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Naðra – Allir vegir til glötunar (Vánagandr, 2016)
+title: Naðra – Allir vegir til glötunar (Vánagandr, 2016)
 featured-image: /music/allir.jpg
 featured-image-alt: allir
 image:

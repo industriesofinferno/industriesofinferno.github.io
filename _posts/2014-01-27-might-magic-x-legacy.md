@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Might & Magic X Legacy
+title: Might & Magic X Legacy
 featured-image: /videogames/mmxlegacy/mmxlegacy.jpg
 featured-image-alt: mmxlegacy cover
 image:

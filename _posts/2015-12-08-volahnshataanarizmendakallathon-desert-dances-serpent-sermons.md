@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Volahn/Shataan/Arizmenda/Kallathon – Desert Dances & Serpent Sermons (Crepusculo Negro, 2015)
+title: Volahn/Shataan/Arizmenda/Kallathon – Desert Dances & Serpent Sermons (Crepusculo Negro, 2015)
 featured-image: /music/desertdances1.jpg
 featured-image-alt: desertdances1
 image:

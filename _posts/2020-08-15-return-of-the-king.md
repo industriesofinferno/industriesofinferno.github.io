@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Lord of the Rings – Ένατη ανάγνωση, Μέρος τρίτο – The Return of the King
+title: Lord of the Rings – Ένατη ανάγνωση, Μέρος τρίτο – The Return of the King
 featured-image: /books/returnking/retking.jpg
 featured-image-alt: retking
 image:

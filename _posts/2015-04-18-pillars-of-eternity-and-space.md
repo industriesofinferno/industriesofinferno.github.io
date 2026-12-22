@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Pillars of Eternity and Space
+title: Pillars of Eternity and Space
 featured-image: /videogames/pillars/i1.jpg
 featured-image-alt: Pillars
 image:

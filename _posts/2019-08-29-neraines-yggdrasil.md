@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Neraines – Yggdrasil (The Satan Records, 2019)
+title: Neraines – Yggdrasil (The Satan Records, 2019)
 featured-image: /music/neraines.jpg
 featured-image-alt: neraines
 image:

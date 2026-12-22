@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Herald of the Hidden, Mark Valentine (Tartarus Press, 2013)
+title: Herald of the Hidden, Mark Valentine (Tartarus Press, 2013)
 featured-image: /books/heraldhidden.jpg
 featured-image-alt: heraldhidden
 image:

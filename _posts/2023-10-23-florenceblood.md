@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Φλόρενς Μπλαντ - Ανδρέας Νικολακόπουλος
+title: Φλόρενς Μπλαντ - Ανδρέας Νικολακόπουλος
 featured-image: /books/florencebl.jpg
 featured-image-alt: florenceblood
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Art as a parasite, and its recipient hosts
+title: Art as a parasite, and its recipient hosts
 featured-image: cabinet.jpg
 featured-image-alt: cabinet
 image:

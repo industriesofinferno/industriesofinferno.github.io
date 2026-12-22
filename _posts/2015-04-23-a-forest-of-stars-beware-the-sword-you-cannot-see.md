@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: A Forest of Stars – Beware the Sword you cannot see (Lupus Lounge, 2015)
+title: A Forest of Stars – Beware the Sword you cannot see (Lupus Lounge, 2015)
 featured-image: /music/aforestofstars.jpg
 featured-image-alt: aforestofstars
 image:

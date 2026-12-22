@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Colin Insole - Valerie & Other Stories (2018)
+title: Colin Insole - Valerie & Other Stories (2018)
 featured-image: /books/valerieinsole.jpg
 featured-image-alt: valerieinsole
 image:

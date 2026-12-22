@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Ο Τόλκιν για την Απόδραση
+title: Ο Τόλκιν για την Απόδραση
 featured-image: /books/tolkien1.jpg
 featured-image-alt: tolkien1.jpg
 image:

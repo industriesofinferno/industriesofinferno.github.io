@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: "Ένα σημαντικό βιβλίο 4: Οι Δύο Μάγοι και ο Βασιλιάς των Κορακιών (Susanna Clarke)"
+title: "Ένα σημαντικό βιβλίο 4: Οι Δύο Μάγοι και ο Βασιλιάς των Κορακιών (Susanna Clarke)"
 featured-image: /books/jstramrnorr1.jpg
 featured-image-alt: jstramrnorr1
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episode 4 (The Great Wave)
+title: Rings of Power – Episode 4 (The Great Wave)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

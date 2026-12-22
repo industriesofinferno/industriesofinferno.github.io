@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Βυζαντινές συνθηματικές πυρές
+title: Βυζαντινές συνθηματικές πυρές
 featured-image: michael-thompson-beacons.jpg
 featured-image-alt: michael-thompson-beacons
 image:

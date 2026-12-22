@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Ebonillumini – Arktos (Wickerman Recordings, 2015)
+title: Ebonillumini – Arktos (Wickerman Recordings, 2015)
 featured-image: /music/ebonillumin.jpg
 featured-image-alt: zalmoxis
 image:

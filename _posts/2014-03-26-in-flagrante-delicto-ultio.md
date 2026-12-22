@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: In Flagrante Delicto – Ultio (Independent, 2013)
+title: In Flagrante Delicto – Ultio (Independent, 2013)
 featured-image: /music/inflagrante.jpg
 featured-image-alt: Ultio cover
 image:

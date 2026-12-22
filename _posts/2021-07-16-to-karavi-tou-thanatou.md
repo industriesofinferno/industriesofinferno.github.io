@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Το Καράβι του Θανάτου και άλλες ιστορίες - Δημοσθένης Βουτυράς (2009)
+title: Το Καράβι του Θανάτου και άλλες ιστορίες - Δημοσθένης Βουτυράς (2009)
 featured-image: /books/voutiras.jpg
 featured-image-alt: voutiras
 image:

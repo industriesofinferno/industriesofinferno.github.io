@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Leviathan – Scar Sighted (Profound Lore Records, 2015)
+title: Leviathan – Scar Sighted (Profound Lore Records, 2015)
 featured-image: /music/scarsighted.jpg
 featured-image-alt: scarsighted
 image:

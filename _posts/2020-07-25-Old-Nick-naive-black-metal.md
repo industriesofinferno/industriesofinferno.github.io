@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Old Nick - Naive Black Metal (Grime Stone Records)
+title: Old Nick - Naive Black Metal (Grime Stone Records)
 featured-image: /music/witchlymph.jpg
 featured-image-alt: witchlymph
 image:

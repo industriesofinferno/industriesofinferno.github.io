@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Macabre Omen – Gods of War, at War (Ván Records, 2015)
+title: Macabre Omen – Gods of War, at War (Ván Records, 2015)
 featured-image: /music/macabre.jpg
 featured-image-alt: macabre
 image:

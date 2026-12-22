@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Funestus – In Perpetual Silence (Self-Released, 2016)
+title: Funestus – In Perpetual Silence (Self-Released, 2016)
 featured-image: /music/funestus.jpg
 featured-image-alt: funestus
 image:

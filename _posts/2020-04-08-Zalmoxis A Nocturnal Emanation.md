@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Zalmoxis – A Nocturnal Emanation (Signal Rex, 2020)
+title: Zalmoxis – A Nocturnal Emanation (Signal Rex, 2020)
 featured-image: /music/zalmoxis.jpg
 featured-image-alt: zalmoxis
 image:

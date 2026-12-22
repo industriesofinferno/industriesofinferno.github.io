@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Megapolisomancy – Παντελής Γιαννουλάκης
+title: Megapolisomancy – Παντελής Γιαννουλάκης
 featured-image: /books/megapolisomancy1.jpg
 featured-image-alt: megapolisomancy1.jpg
 image:

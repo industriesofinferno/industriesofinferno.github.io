@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Torment - Tides of Numenera
+title: Torment - Tides of Numenera
 featured-image: /videogames/numenera/torment1.jpg
 featured-image-alt: torment1
 image:

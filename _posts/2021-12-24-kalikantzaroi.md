@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Καλικάντζαροι - Κίνητρα και ορμές
+title: Καλικάντζαροι - Κίνητρα και ορμές
 featured-image: /folklore/kallikazantoroi.jpg
 featured-image-alt: Καλικάντζαροι πριονίζουν
 image:

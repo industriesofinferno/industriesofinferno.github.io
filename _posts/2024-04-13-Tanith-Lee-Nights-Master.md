@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Night's Master - Tanith Lee
+title: Night's Master - Tanith Lee
 featured-image: /books/nightmaster1.jpg
 featured-image-alt: nightmaster1
 image:

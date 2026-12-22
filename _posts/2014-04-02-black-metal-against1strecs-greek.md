@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Black Metal ενάντια στον Πρωτοδισκακισμό
+title: Black Metal ενάντια στον Πρωτοδισκακισμό
 featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:

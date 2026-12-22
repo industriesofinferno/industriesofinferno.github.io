@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Insulter’s Altar – Devastating the Original Sin (Independent, 2019)
+title: Insulter’s Altar – Devastating the Original Sin (Independent, 2019)
 featured-image: /music/a2002165649_10.jpg
 featured-image-alt: a2002165649_10
 image:

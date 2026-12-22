@@ -20,7 +20,7 @@ title: Gaming Corner
             </div>
           </a>
           <div class="p-2">
-            <a href="{{ post.url }}"><h2 class="text-5xl lg:text-xl hover:text-blue-400">{{ post.real-post-title }}</h2></a>
+            <a href="{{ post.url }}"><h2 class="text-5xl lg:text-xl hover:text-blue-400">{{ post.title }}</h2></a>
             <span class="post-meta text-red-600 text-2xl lg:text-base">{{ post.date | date: "%b %-d, %Y" }}</span><br>
             <!--{% if post.author %}{{ post.author }}<span></span>{% endif %}-->
             <span class=" text-3xl lg:text-base">{{ post.excerpt | truncatewords: 40 }}</span>
@@ -37,7 +37,7 @@ title: Gaming Corner
               </div>
             </a>
             <div class="p-2">
-              <a href="{{ post.url }}"><h2 class="text-4xl lg:text-xl hover:text-blue-400">{{ post.real-post-title }}</h2></a>
+              <a href="{{ post.url }}"><h2 class="text-4xl lg:text-xl hover:text-blue-400">{{ post.title }}</h2></a>
               <span class="post-meta text-red-600">{{ post.date | date: "%b %-d, %Y" }}</span><br>
             </div>          
         </div>

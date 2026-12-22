@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Κάποιοι δεν πεθαίνουν ποτέ - Dana Grigorcea, μτφρ. Γιάννης Καλιφατίδης (Κίχλη, 2024)
+title: Κάποιοι δεν πεθαίνουν ποτέ - Dana Grigorcea, μτφρ. Γιάννης Καλιφατίδης (Κίχλη, 2024)
 featured-image: /books/kapoioiden.jpg
 featured-image-alt: Κάποιοι δεν πεθαίνουν ποτέ
 image:

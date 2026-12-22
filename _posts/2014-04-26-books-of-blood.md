@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Τα Βιβλία Του Αίματος (Clive Barker, 1984)
+title: Τα Βιβλία Του Αίματος (Clive Barker, 1984)
 featured-image: /books/booksofblood1.jpg
 featured-image-alt: booksofbloodcover
 image:

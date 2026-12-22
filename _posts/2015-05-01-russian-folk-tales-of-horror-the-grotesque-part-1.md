@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Russian Folk-tales of Horror & the Grotesque, part 1
+title: Russian Folk-tales of Horror & the Grotesque, part 1
 featured-image: /folklore/slavic_mythology__rusalka_by_masiani-d6bxjkg.jpg
 featured-image-alt: slavic_mythology__rusalka_by_masiani
 image:

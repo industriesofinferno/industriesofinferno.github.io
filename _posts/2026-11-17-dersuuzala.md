@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Ντερσού Ουζαλά - Βλάντιμιρ Αρσένιεβ, μτφρ. Νίκος Χαραλαμπίδης (Στοχαστής, 2019)
+title: Ντερσού Ουζαλά - Βλάντιμιρ Αρσένιεβ, μτφρ. Νίκος Χαραλαμπίδης (Στοχαστής, 2019)
 featured-image: /books/dersuuzala.jpg
 featured-image-alt: Ντερσού Ουζαλά
 image:

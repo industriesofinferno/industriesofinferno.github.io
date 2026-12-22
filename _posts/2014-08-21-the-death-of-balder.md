@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Death of Balder
+title: The Death of Balder
 featured-image: baldr.jpg
 featured-image-alt: Death of Balder
 image:

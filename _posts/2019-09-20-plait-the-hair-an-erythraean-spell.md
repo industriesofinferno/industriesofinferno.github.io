@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Plait the Hair – An Erythraean spell
+title: Plait the Hair – An Erythraean spell
 featured-image: /folklore/11127132543_6aea4435a0_o.jpg
 featured-image-alt: 11127132543_6aea4435a0_o.
 image:

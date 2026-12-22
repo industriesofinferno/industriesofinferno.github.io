@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 2025 – Top music albums
+title: 2025 – Top music albums
 featured-image: /music/charthor.png
 featured-image-alt: charthor
 image:

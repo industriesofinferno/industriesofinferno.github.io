@@ -35,7 +35,7 @@ layout: default
 
             <div class="p-2">
               <a href="{{ post.url }}">
-                <h2 class="text-5xl xl:text-xl hover:text-blue-400">{{ post.real-post-title }}</h2>
+                <h2 class="text-5xl xl:text-xl hover:text-blue-400">{{ post.title }}</h2>
               </a>
                 <span class="post-meta text-red-600 text-2xl xl:text-base">{{ post.date | date: "%b %-d, %Y" }}</span><br>
                 <!--{% if post.author %}{{ post.author }}<span></span>{% endif %}-->
@@ -69,7 +69,7 @@ layout: default
 
           <div class="p-2">
             <a href="{{ post.url }}">
-              <h2 class="text-4xl xl:text-xl hover:text-blue-400">{{ post.real-post-title }}</h2>
+              <h2 class="text-4xl xl:text-xl hover:text-blue-400">{{ post.title }}</h2>
             </a>
               <span class="post-meta text-red-600">{{ post.date | date: "%b %-d, %Y" }}</span><br>
           </div>

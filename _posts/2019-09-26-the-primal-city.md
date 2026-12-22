@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Η αρχέγονη πόλη (Clark Ashton Smith, 1934)
+title: Η αρχέγονη πόλη (Clark Ashton Smith, 1934)
 featured-image: pc110013.jpg
 featured-image-alt: pc110013
 image:

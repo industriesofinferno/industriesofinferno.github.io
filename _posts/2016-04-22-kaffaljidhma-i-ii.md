@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Kaffaljidhma – I & II (The Throat, 2016)
+title: Kaffaljidhma – I & II (The Throat, 2016)
 featured-image: /music/kaffaljidhma.jpg
 featured-image-alt: kaffaljidhma
 image:

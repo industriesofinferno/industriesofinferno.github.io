@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Ανατριχίλες
+title: Ανατριχίλες
 featured-image: /books/anatrichiles_seira.jpg
 featured-image-alt: anatrichiles_seira
 image:

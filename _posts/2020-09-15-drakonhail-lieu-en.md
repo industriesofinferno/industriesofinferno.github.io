@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Drakonhail – L'autre lieu demo (Rempart Immortel, 2020)
+title: Drakonhail – L'autre lieu demo (Rempart Immortel, 2020)
 featured-image: /music/drakonhaillieu.jpg
 featured-image-alt: drakonhaillieu
 image:

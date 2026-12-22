@@ -28,7 +28,7 @@ title: Blog
           </a>
 
           <div class="p-2">
-            <h2 class="text-xl hover:text-teal-700"><a href="{{ post.url }}">{{ post.real-post-title }}</a></h2></a>
+            <h2 class="text-xl hover:text-teal-700"><a href="{{ post.url }}">{{ post.title }}</a></h2></a>
             <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span><br>
             <!--{% if post.author %}{{ post.author }}<span></span>{% endif %}-->
             {{ post.excerpt | truncatewords: 40 }}

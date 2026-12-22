@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Lord Vigo – Danse De Noir (High Roller Records, 2020)
+title: Lord Vigo – Danse De Noir (High Roller Records, 2020)
 featured-image: /music/dansedenoir.jpg
 featured-image-alt: dansedenoir
 image:

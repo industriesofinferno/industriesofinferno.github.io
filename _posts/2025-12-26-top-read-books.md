@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 2025 – Βιβλιόλιστα
+title: 2025 – Βιβλιόλιστα
 featured-image: /dolmenbooks.jpg
 featured-image-alt: dolmenbooks
 image:

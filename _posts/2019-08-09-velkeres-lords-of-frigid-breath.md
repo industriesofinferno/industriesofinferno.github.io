@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Velkeres - Lords of the Frigid Breath
+title: Velkeres - Lords of the Frigid Breath
 featured-image: /trpg/selas.jpg
 featured-image-alt: selas
 image:

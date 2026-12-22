@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Ψ.Χ. – Το Φως Το Αληθινό (Independent, 2016)
+title: Ψ.Χ. – Το Φως Το Αληθινό (Independent, 2016)
 featured-image: /music/fosalth.jpg
 featured-image-alt: fosalth
 image:

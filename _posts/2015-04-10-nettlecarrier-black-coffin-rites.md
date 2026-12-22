@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Nettlecarrier – Black Coffin Rites (Aftermath Music, 2015)
+title: Nettlecarrier – Black Coffin Rites (Aftermath Music, 2015)
 featured-image: /music/nettlecarrier.jpg
 featured-image-alt: Black Coffin Rites
 image:

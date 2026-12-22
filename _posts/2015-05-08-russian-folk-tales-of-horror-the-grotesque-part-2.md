@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Russian Folk-tales of Horror & the Grotesque, part 2
+title: Russian Folk-tales of Horror & the Grotesque, part 2
 featured-image: /folklore/slavic_mythology___leszy_by_masiani-d6bxjgn.jpg
 featured-image-alt: slavic_mythology___leszy_by_masiani
 image:

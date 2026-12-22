@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Build a Witch challenge - Pirwekil, a bridge witch
+title: Build a Witch challenge - Pirwekil, a bridge witch
 featured-image: /folklore/witchbridge.jpg
 featured-image-alt: witchbridge
 image:

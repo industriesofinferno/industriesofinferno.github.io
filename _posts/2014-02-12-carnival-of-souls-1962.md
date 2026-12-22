@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Carnival of Souls (Herk Harvey, 1962)
+title: Carnival of Souls (Herk Harvey, 1962)
 featured-image: /films/carnival1.jpeg
 featured-image-alt: Carnival of Souls cover
 image:

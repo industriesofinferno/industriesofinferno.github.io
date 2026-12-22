@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Slutet – Slutet (Teratology Sound & Vision/Psychedelic Lotus Order Records, 2016)
+title: Slutet – Slutet (Teratology Sound & Vision/Psychedelic Lotus Order Records, 2016)
 featured-image: /music/slutet.jpg
 featured-image-alt: slutet
 image:

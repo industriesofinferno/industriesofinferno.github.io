@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 9+2 Post Punk albums
+title: 9+2 Post Punk albums
 featured-image: batcave.jpg
 featured-image-alt: batcave logo
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 9 Χάρτες ενάντια στις χαρτογραφικές συμβάσεις
+title: 9 Χάρτες ενάντια στις χαρτογραφικές συμβάσεις
 featured-image: /geography/watersheds.jpg
 featured-image-alt: watersheds
 image:

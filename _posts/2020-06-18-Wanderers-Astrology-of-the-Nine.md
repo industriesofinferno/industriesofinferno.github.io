@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Spectral Lore & Mare Cognitum – Wanderers - Astrology of the Nine (I, Voidhanger, 2020)
+title: Spectral Lore & Mare Cognitum – Wanderers - Astrology of the Nine (I, Voidhanger, 2020)
 featured-image: /music/wanderers.jpg
 featured-image-alt: wanderers
 image:

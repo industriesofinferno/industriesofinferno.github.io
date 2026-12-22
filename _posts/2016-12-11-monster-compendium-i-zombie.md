@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Monster Compendium I - Zombie
+title: Monster Compendium I - Zombie
 featured-image: /folklore/Wiedergaenger.jpg
 featured-image-alt: Wiedergaenger
 image:

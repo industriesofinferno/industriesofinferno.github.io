@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Village of Sirtol
+title: The Village of Sirtol
 featured-image: /trpg/banks-nw.jpg
 featured-image-alt: banks-nw
 image:

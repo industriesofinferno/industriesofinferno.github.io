@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: "Ένα σημαντικό βιβλίο 5: Τα βιβλία του Δάσους, της Θάλασσας, του Βουνού"
+title: "Ένα σημαντικό βιβλίο 5: Τα βιβλία του Δάσους, της Θάλασσας, του Βουνού"
 featured-image: /books/dasous0.jpg
 featured-image-alt: dasous
 image:

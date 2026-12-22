@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: "Ένα σημαντικό βιβλίο 2: Παγκόσμιος Μυθολογία (επιμέλεια Felix Guirand)"
+title: "Ένα σημαντικό βιβλίο 2: Παγκόσμιος Μυθολογία (επιμέλεια Felix Guirand)"
 featured-image: /books/pagkosmios-mithologia-ditomo.jpg
 featured-image-alt: pagkosmios-mithologia-ditomo.jpg
 image:

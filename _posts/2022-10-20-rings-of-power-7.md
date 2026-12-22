@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episode 7 (The Eye)
+title: Rings of Power – Episode 7 (The Eye)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

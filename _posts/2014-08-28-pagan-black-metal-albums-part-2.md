@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Pagan Black Metal albums (part 2)
+title: Pagan Black Metal albums (part 2)
 featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:

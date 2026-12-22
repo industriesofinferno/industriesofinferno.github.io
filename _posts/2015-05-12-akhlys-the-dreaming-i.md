@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Akhlys – The Dreaming I (Debemur Morti, 2015)
+title: Akhlys – The Dreaming I (Debemur Morti, 2015)
 featured-image: /music/akhlys-the-dreaming.jpg
 featured-image-alt: akhlys
 image:

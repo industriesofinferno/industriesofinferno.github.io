@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Castle of Otranto (Horace Walpole, 1764)
+title: The Castle of Otranto (Horace Walpole, 1764)
 featured-image: /books/otranto1.jpg
 featured-image-alt: Otranto
 image:

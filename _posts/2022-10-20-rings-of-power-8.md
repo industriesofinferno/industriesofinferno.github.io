@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episode 8 (Alloyed)
+title: Rings of Power – Episode 8 (Alloyed)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

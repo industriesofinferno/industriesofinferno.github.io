@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The VVitch - A New England Folktale (Robert Eggers, 2015) [GR]
+title: The VVitch - A New England Folktale (Robert Eggers, 2015) [GR]
 featured-image: /films/vvitchposter.jpg
 featured-image-alt: vvitchposter
 image:

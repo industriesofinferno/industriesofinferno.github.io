@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Monster Compendium I - Vampire
+title: Monster Compendium I - Vampire
 featured-image: /folklore/boris_karloff.jpg
 featured-image-alt: boris_karloff
 image:

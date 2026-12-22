@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Boughs and Byways of Ytene – Martin Locker
+title: The Boughs and Byways of Ytene – Martin Locker
 featured-image: /books/ytene2.jpg
 featured-image-alt: ytene
 image:

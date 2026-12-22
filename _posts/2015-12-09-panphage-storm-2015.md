@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Panphage – Storm (Ætergap Productions, 2015)
+title: Panphage – Storm (Ætergap Productions, 2015)
 featured-image: /music/storm.jpg
 featured-image-alt: storm
 image:

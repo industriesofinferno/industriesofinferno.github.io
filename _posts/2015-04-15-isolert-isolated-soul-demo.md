@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Isolert – Isolated Soul demo (Independent, 2015)
+title: Isolert – Isolated Soul demo (Independent, 2015)
 featured-image: /music/isolert.jpg
 featured-image-alt: Isolated Soul
 image:

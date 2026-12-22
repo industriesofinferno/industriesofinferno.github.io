@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episode 5 (Partings)
+title: Rings of Power – Episode 5 (Partings)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

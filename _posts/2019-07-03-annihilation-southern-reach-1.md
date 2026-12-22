@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Annihilation (Jeff VanderMeer, 2014)
+title: Annihilation (Jeff VanderMeer, 2014)
 featured-image: /books/jeff-vandermeer-annihilation-highlark.jpg
 featured-image-alt: jeff-vandermeer-annihilation-highlark
 image:

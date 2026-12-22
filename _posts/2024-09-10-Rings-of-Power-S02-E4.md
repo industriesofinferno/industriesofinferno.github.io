@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power, Season 2, Episode 4
+title: Rings of Power, Season 2, Episode 4
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

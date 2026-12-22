@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Clark Ashton Smith Collected Fantasies, vol 3 – A Vintage from Atlantis
+title: Clark Ashton Smith Collected Fantasies, vol 3 – A Vintage from Atlantis
 featured-image: /books/vintagefromatlantis.jpg
 featured-image-alt: vintagefromatlantis
 image:

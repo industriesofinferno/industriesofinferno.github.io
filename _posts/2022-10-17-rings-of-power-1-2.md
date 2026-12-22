@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episodes 1 (A Shadow of the Past) & 2 (Adrift)
+title: Rings of Power – Episodes 1 (A Shadow of the Past) & 2 (Adrift)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

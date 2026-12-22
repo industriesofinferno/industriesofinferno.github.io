@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Μπενβενούτο Τσελίνι - Όταν το Κολοσσαίο ξεχείλισε με φαντάσματα
+title: Μπενβενούτο Τσελίνι - Όταν το Κολοσσαίο ξεχείλισε με φαντάσματα
 featured-image: coliseum.jpg
 featured-image-alt: coliseum
 image:

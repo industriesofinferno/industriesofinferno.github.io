@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Ustalost – The Spoor Of Vipers (Sibir Records, 2016)
+title: Ustalost – The Spoor Of Vipers (Sibir Records, 2016)
 featured-image: /music/ustalost.jpg
 featured-image-alt: ustalost
 image:

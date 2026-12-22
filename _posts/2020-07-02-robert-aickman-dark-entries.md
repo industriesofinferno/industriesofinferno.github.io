@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Robert Aickman – Dark Entries (1964)
+title: Robert Aickman – Dark Entries (1964)
 featured-image: /books/aickman.jpg
 featured-image-alt: aickman
 image:

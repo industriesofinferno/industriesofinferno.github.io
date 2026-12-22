@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Obskuritatem –  Hronika iz mraka (Black Gangrene Productions, 2020)
+title: Obskuritatem –  Hronika iz mraka (Black Gangrene Productions, 2020)
 featured-image: /music/obskuritatemhronika.jpg
 featured-image-alt: obskuritatemhronika
 image:

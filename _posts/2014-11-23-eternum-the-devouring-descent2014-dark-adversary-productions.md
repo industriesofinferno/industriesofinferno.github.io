@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Eternum – The Devouring Descent (2014 – Dark Adversary Productions)
+title: Eternum – The Devouring Descent (2014 – Dark Adversary Productions)
 featured-image: /music/The_Devouring_Descent.jpg
 featured-image-alt: The_Devouring_Descent
 image:

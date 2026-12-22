@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Dragon Magazine rants 2 – Language
+title: Dragon Magazine rants 2 – Language
 featured-image: /trpg/dragon-magazine-001.jpg
 featured-image-alt: dragon-magazine-001
 image:

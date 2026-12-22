@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Dark Sonority – Kaosrekviem (Terratur, 2012)
+title: Dark Sonority – Kaosrekviem (Terratur, 2012)
 featured-image: /music/darksonority.jpg
 featured-image-alt: kaosrekviem cover
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Dödfödd – Demo 15 (Independent)
+title: Dödfödd – Demo 15 (Independent)
 featured-image: /music/dodfoll.jpg
 featured-image-alt: dodfoll
 image:

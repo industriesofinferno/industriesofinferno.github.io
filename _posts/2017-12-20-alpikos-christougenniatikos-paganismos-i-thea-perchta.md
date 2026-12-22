@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Αλπικός χριστουγεννιάτικος παγανισμός – Η θεά Πέρχτα
+title: Αλπικός χριστουγεννιάτικος παγανισμός – Η θεά Πέρχτα
 featured-image: /folklore/masopust_drc5bec3adme_10.jpg
 featured-image-alt: masopust_drc5bec3adme_10
 image:

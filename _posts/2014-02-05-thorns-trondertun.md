@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Thorns – Trøndertun (Independent, 1992)
+title: Thorns – Trøndertun (Independent, 1992)
 featured-image: /music/thorns1.jpg
 featured-image-alt: Trøndertun cover
 image:

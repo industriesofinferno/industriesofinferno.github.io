@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Isolert – No Hope, No Light…Only Death (Ogmios Underground, 2016)
+title: Isolert – No Hope, No Light…Only Death (Ogmios Underground, 2016)
 featured-image: /music/isolert1.jpg
 featured-image-alt: kaffaljisolert1idhma
 image:

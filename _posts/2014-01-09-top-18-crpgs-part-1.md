@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Top 18 CRPG’s – part 1
+title: Top 18 CRPG’s – part 1
 featured-image: elmore.jpg
 featured-image-alt: fellowship of the lance
 image:

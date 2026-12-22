@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Black Sword Thunder Attack – March of the Damned (No Remorse, 2020)
+title: Black Sword Thunder Attack – March of the Damned (No Remorse, 2020)
 featured-image: /music/blswthatt.jpg
 featured-image-alt: testofme
 image:

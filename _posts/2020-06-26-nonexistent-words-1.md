@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: A mass of non-existent words, part 1
+title: A mass of non-existent words, part 1
 featured-image: cthl.jpg
 featured-image-alt: cthl
 image:

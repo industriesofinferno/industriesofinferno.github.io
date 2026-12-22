@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Præternatura – Symmetry Of The Void (Independent, 2016)
+title: Præternatura – Symmetry Of The Void (Independent, 2016)
 featured-image: /music/prc3a6ternatura.jpg
 featured-image-alt: prc3a6ternatura
 image:

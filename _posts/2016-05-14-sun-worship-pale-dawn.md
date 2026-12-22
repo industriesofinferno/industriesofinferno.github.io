@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Sun Worship – Pale Dawn (Golden Antenna Record, 2016)
+title: Sun Worship – Pale Dawn (Golden Antenna Record, 2016)
 featured-image: /music/sunworshippaledawn.jpg
 featured-image-alt: sunworshippaledawn
 image:

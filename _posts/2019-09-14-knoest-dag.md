@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Knoest – Dag (Ván Records, 2019)
+title: Knoest – Dag (Ván Records, 2019)
 featured-image: /music/Knoest-Dag-01.jpg
 featured-image-alt: Knoest-Dag-01
 image:

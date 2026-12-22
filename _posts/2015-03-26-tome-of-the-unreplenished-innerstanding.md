@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Tome of the Unreplenished – Innerstanding (I, Voidhanger, 2015)
+title: Tome of the Unreplenished – Innerstanding (I, Voidhanger, 2015)
 featured-image: /music/ivr039_tome_of_the_unreplenished_front_cover.jpg
 featured-image-alt: Innerstanding
 image:

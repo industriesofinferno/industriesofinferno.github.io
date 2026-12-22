@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Αυτός ο χειμώνας, Δημήτρης Καρακίτσος (Αντίποδες, 2024)
+title: Αυτός ο χειμώνας, Δημήτρης Καρακίτσος (Αντίποδες, 2024)
 featured-image: /books/autosoheimonas.jpg
 featured-image-alt: Αυτός ο χειμώνας
 image:

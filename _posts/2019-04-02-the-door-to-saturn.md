@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Clark Ashton Smith Collected Fantasies, vol 2 – The Door to Saturn
+title: Clark Ashton Smith Collected Fantasies, vol 2 – The Door to Saturn
 featured-image: /books/the-door-to-saturn.jpg
 featured-image-alt: the-door-to-saturn
 image:

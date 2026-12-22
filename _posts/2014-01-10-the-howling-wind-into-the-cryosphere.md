@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Howling Wind – Into the Cryosphere (Profound Lore, 2010)
+title: The Howling Wind – Into the Cryosphere (Profound Lore, 2010)
 featured-image: /music/cryosphere.jpg
 featured-image-alt: cryosphere cover
 image:

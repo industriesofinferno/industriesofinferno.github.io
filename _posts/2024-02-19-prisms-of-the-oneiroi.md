@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Prisms of the Oneiroi – Martin Locker
+title: Prisms of the Oneiroi – Martin Locker
 featured-image: /books/prismsoneiroi.jpg
 featured-image-alt: prismsoneiroi
 image:

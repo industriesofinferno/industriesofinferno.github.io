@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Channeler - Conscience (Deathhammer Records, 2020)
+title: Channeler - Conscience (Deathhammer Records, 2020)
 featured-image: /music/conscience.jpg
 featured-image-alt: conscience
 image:

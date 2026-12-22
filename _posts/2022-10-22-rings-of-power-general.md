@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Εμπειρία και αποτίμηση
+title: Rings of Power – Εμπειρία και αποτίμηση
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

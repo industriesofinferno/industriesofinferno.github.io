@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episode 3 (Adar)
+title: Rings of Power – Episode 3 (Adar)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

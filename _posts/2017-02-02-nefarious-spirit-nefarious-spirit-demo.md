@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Nefarious Spirit – Nefarious Spirit demo (Underground Soundscapes, 2016)
+title: Nefarious Spirit – Nefarious Spirit demo (Underground Soundscapes, 2016)
 featured-image: /music/nefspirit.jpg
 featured-image-alt: nefspirit
 image:

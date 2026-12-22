@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Rings of Power – Episode 6 (Udûn)
+title: Rings of Power – Episode 6 (Udûn)
 featured-image: /tv/roptitle.jpg
 featured-image-alt: roptitle
 image:

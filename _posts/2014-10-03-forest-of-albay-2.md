@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Το Δάσος του Άλμπεϊ, μέρος δεύτερο
+title: Το Δάσος του Άλμπεϊ, μέρος δεύτερο
 featured-image: fer.jpg
 featured-image-alt: markelesi
 image:

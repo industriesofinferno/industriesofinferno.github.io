@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The old knowledge & other strange tales - Rosalie Parker (Tartarus Press, 2011)
+title: The old knowledge & other strange tales - Rosalie Parker (Tartarus Press, 2011)
 featured-image: /books/theoldknowledge1.jpg
 featured-image-alt: testofme
 image:

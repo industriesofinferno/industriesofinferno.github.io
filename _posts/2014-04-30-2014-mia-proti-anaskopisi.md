@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 2014 - Μια πρώτη ανασκόπηση
+title: 2014 - Μια πρώτη ανασκόπηση
 featured-image: /mistforest1.jpg
 featured-image-alt: genreic black metal aesthetics
 image:

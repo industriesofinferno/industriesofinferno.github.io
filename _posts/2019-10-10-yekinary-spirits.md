@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Yekinary Spirits
+title: Yekinary Spirits
 featured-image: /folklore/spider1.jpg
 featured-image-alt: spider1
 image:

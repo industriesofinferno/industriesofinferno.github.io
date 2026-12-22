@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Of hearth infants; an elven origin 
+title: Of hearth infants; an elven origin 
 featured-image: /trpg/Johann_Balthasar_Probst_001.jpg
 featured-image-alt: Johann_Balthasar_Probst_001
 image:

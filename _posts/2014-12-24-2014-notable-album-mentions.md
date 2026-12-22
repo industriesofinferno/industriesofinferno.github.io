@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: 2014 notable album mentions
+title: 2014 notable album mentions
 featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:

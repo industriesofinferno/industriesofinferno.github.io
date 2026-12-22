@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Vivus Humare – Einkehr (Eisenwald, 2015)
+title: Vivus Humare – Einkehr (Eisenwald, 2015)
 featured-image: /music/vivus.jpg
 featured-image-alt: Einkehr
 image:

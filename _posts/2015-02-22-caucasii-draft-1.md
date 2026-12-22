@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Caucasii draft 1
+title: Caucasii draft 1
 featured-image: viy.jpg
 featured-image-alt: viy
 image:

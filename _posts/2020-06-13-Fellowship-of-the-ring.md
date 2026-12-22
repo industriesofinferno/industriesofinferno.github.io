@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Lord of the Rings – Ένατη ανάγνωση, Μέρος πρώτο – Fellowship of the Ring
+title: Lord of the Rings – Ένατη ανάγνωση, Μέρος πρώτο – Fellowship of the Ring
 featured-image: /books/for1.jpg
 featured-image-alt: for
 image:

@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Abhartach – Το Κελτικό βαμπιρικό ελατήριο
+title: Abhartach – Το Κελτικό βαμπιρικό ελατήριο
 featured-image: /folklore/zz19_017.jpg
 featured-image-alt: zz19_017
 image:

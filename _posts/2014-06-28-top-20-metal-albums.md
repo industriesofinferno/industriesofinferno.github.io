@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Top 20 metal albums
+title: Top 20 metal albums
 featured-image: /mistforest1.jpg
 featured-image-alt: mistforest1
 image:

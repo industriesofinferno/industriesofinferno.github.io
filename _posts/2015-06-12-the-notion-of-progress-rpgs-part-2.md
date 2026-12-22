@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The notion of Progress & RPG’s (part 2)
+title: The notion of Progress & RPG’s (part 2)
 featured-image: /trpg/infinitestaircase.jpg
 featured-image-alt: skala1
 image:

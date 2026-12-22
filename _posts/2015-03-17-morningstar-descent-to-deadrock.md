@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Morningstar - Descent to Deadrock (Red Herring Labs, 2015)
+title: Morningstar - Descent to Deadrock (Red Herring Labs, 2015)
 featured-image: /videogames/morningstar/1.jpg
 featured-image-alt: morningstar cover
 image:

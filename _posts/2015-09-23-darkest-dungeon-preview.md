@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Darkest Dungeon preview
+title: Darkest Dungeon preview
 featured-image: /videogames/ddungeoncover.jpg
 featured-image-alt: ddungeoncover
 image:

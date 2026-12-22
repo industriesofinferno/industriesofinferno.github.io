@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Dragonphoenix Chronicles - Indomitable (Θάνος Κερμίτσης, 2013)
+title: The Dragonphoenix Chronicles - Indomitable (Θάνος Κερμίτσης, 2013)
 featured-image: /films/drakophe.jpg
 featured-image-alt: Dragonphoenix cover
 image:

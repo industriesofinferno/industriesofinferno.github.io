@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Stranger Things
+title: Stranger Things
 featured-image: /films/gs-header2.jpg
 featured-image-alt: gs-header2
 image:

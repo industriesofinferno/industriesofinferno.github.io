@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Dies Irae – Circle of Leth demo (Independent, 1994)
+title: Dies Irae – Circle of Leth demo (Independent, 1994)
 featured-image: /music/circle-of-leth_inside.jpg
 featured-image-alt: Circle of Leth cover
 image:

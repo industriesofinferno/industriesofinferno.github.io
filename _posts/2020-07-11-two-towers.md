@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Lord of the Rings – Ένατη ανάγνωση, Μέρος δεύτερο – The Two Towers
+title: Lord of the Rings – Ένατη ανάγνωση, Μέρος δεύτερο – The Two Towers
 featured-image: /books/twotowers/twotowersjohnhowe.jpg
 featured-image-alt: twotowersjohnhowe
 image:

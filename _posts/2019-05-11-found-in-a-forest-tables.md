@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Found in a forest clearing 
+title: Found in a forest clearing 
 featured-image: /trpg/Ookawa.jpg
 featured-image-alt: Ookawa
 image:

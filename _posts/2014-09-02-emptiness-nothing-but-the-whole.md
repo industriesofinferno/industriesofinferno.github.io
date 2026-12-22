@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Emptiness – Nothing but the Whole (Dark Descent Records, 2014)
+title: Emptiness – Nothing but the Whole (Dark Descent Records, 2014)
 featured-image: /music/emptiness.jpg
 featured-image-alt: emptiness
 image:

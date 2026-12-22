@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Keyholes and the Uncanny, Part 1 - General Remarks
+title: Keyholes and the Uncanny, Part 1 - General Remarks
 featured-image: cavekey.jpg
 featured-image-alt: cavekey
 image:

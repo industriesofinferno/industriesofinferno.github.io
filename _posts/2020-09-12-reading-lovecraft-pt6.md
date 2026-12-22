@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Reading Lovecraft – Part 6
+title: Reading Lovecraft – Part 6
 featured-image: /books/lovecraft.jpg
 featured-image-alt: lovecraft
 image:

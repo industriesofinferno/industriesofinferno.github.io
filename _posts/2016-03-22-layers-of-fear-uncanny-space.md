@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Layers of Fear & Uncanny Space
+title: Layers of Fear & Uncanny Space
 featured-image: /videogames/lof/1.jpg
 featured-image-alt: lof
 image:

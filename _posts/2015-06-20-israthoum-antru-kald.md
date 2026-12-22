@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Israthoum – Antru Kald (Daemon Worship Productions, 2015)
+title: Israthoum – Antru Kald (Daemon Worship Productions, 2015)
 featured-image: /music/a3820291102_10.jpg
 featured-image-alt: macabre
 image:

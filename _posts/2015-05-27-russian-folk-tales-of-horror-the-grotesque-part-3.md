@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Russian Folk-tales of Horror & the Grotesque, part 3
+title: Russian Folk-tales of Horror & the Grotesque, part 3
 featured-image: /folklore/baba.jpg
 featured-image-alt: baba
 image:

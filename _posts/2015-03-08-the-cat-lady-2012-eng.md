@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: The Cat Lady (Harvester Games, 2012) [English]
+title: The Cat Lady (Harvester Games, 2012) [English]
 featured-image: /videogames/catlady/catlady1.jpg
 featured-image-alt: catlady cover
 categories: [gaming]

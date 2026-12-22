@@ -1,6 +1,6 @@
 ---
 layout: post
-real-post-title: Clark Ashton Smith Collected Fantasies, vol 5 – The Last Hieroglyph
+title: Clark Ashton Smith Collected Fantasies, vol 5 – The Last Hieroglyph
 featured-image: /books/lasth.jpg
 featured-image-alt: lasth
 image:
