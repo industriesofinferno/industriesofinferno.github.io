@@ -4,7 +4,7 @@ title: 2025 – Top music albums
 featured-image: /music/charthor.png
 featured-image-alt: charthor
 image:
-  path: /assets/music/charthor.png
+  path: /assets/images/music/charthor.png
 categories: [music]
 tags:  [lists, 2025]
 excerpt: Τα κορυφαία φετινά άλμπουμ

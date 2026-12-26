@@ -4,7 +4,7 @@ title: The VVitch - A New England Folktale (Robert Eggers, 2015) [EN]
 featured-image: /films/vvitchposter.jpg
 featured-image-alt: vvitchposter
 image:
-  path: /assets/films/vvitchposter.jpg
+  path: /assets/images/films/vvitchposter.jpg
 categories: [movies]
 tags:  [horror, folklore, 2015]
 excerpt: A film of delightfully disturbing content, an ode to folklore countryside horror, the movie equivalent of a candle in the middle of darkness

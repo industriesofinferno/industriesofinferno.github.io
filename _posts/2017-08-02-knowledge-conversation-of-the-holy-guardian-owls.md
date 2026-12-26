@@ -4,7 +4,7 @@ title: Knowledge & Conversation of the Holy Guardian Owls
 featured-image: owls.jpg
 featured-image-alt: owls
 image:
-  path: /assets/images/owls
+  path: /assets/images/owls.jpg
 categories: [misc]
 tags:  [occult, tv]
 excerpt: Twin peaks and occult philosophy

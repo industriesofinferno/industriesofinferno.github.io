@@ -4,7 +4,7 @@ title: The Nacirema people
 featured-image: north_america_1797.jpg
 featured-image-alt: north_america_1797
 image:
-  path: /assets/images/north_america_1797
+  path: /assets/images/north_america_1797.jpg
 categories: [misc]
 tags:  [anthropology]
 excerpt: An anthropological curio.

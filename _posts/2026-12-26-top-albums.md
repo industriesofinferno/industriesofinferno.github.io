@@ -4,7 +4,7 @@ title: 2026 – Top music albums
 featured-image: /music/2026chart.png
 featured-image-alt: 2026chart
 image:
-  path: /assets/music/2026chart.png
+  path: /assets/images/music/2026chart.png
 categories: [music]
 tags:  [lists, 2026]
 excerpt: Τα κορυφαία φετινά άλμπουμ
