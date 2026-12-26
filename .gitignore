@@ -1,4 +1,5 @@
 _site
 node_modules
 Gemfile.lock
-_includes/tailwind.js.jekyll-cache/
+_includes/tailwind.js
+.jekyll-cache/
